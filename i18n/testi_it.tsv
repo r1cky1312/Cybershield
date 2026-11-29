@@ -4,6 +4,7 @@
 96e9b5350f	index.html	<a1>Esempi</a1>
 88699764f4	index.html	<a1>Assistenza PC</a1>
 07b2cdbc78	index.html	<a1>Prezzi</a1>
+3c8417ef2a	index.html	<a1>Crea il tuo sito</a1>
 d72e6aeabe	index.html	<a1>Analisi gratuita</a1>
 b9573f9431	index.html	<span1></span1> Per ristoranti, negozi, studi e artigiani di Torino
 2aca697d03	index.html	Siti web per attività di Torino, <span1>pronti in pochi giorni.</span1>
@@ -154,7 +155,9 @@ da2e18dfa0	index.html	Scansione header e vulnerabilità note
 3024be5e8d	index.html	Report mensile con priorità
 248c4a7e3f	index.html	Interventi correttivi a tariffa agevolata
 28141928b5	index.html	Richiedi Sicurezza
-0f099af4fc	index.html	Prezzi indicativi per siti vetrina. Per e-commerce, prenotazioni o esigenze particolari prepariamo un preventivo dedicato. Prezzi + IVA se dovuta.
+6e33b1f5d0	index.html	<b1>Vuoi sapere quanto costa il tuo sito?</b1><span2>Rispondi a 10 domande e guarda la bozza prendere forma, con il prezzo esatto.</span2>
+5a77431fb6	index.html	🧩 Crea il tuo sito
+68d8240873	index.html	Prezzi indicativi per siti vetrina. Per e-commerce e prenotazioni calcola il prezzo con il configuratore; per esigenze particolari prepariamo un preventivo dedicato. Prezzi + IVA se dovuta.
 769748b89b	index.html	Condizioni in breve
 c3846a0d3f	index.html	<b1>Paghi dopo il preventivo.</b1> Prima ne parliamo, poi ricevi un preventivo scritto e paghi solo se ti convince.
 c23b90471d	index.html	<b1>Disdetta.</b1> I piani mensili non hanno vincoli di durata: si disdicono quando vuoi, con 30 giorni di preavviso.
@@ -193,7 +196,7 @@ dfd64a0cbe	index.html	A te. Anche quando il dominio è incluso nel piano mensile
 600e9e73e9	index.html	Garantite che il sito non verrà mai attaccato?
 b1a4ec12d3	index.html	Nessuno può garantire rischio zero. Riduciamo molto le possibilità con aggiornamenti, configurazioni sicure e backup, così un eventuale problema si risolve in fretta.
 a04312a875	index.html	Come si paga?
-1a48a2b716	index.html	Solo dopo aver approvato il preventivo scritto: bonifico o pagamento elettronico. Per i piani mensili il canone si paga una volta al mese.
+80959d9f8a	index.html	Solo dopo aver approvato il preventivo scritto: con PayPal o bonifico. Per i piani mensili il canone si paga una volta al mese.
 e49c2447fc	index.html	Parliamone
 8915b28c75	index.html	Pronto a far lavorare meglio il tuo sito?
 ac46fca9d6	index.html	Scrivici su WhatsApp: rispondiamo di solito in giornata. Se hai già un sito ti diciamo cosa migliorare, se non ce l'hai ti prepariamo una bozza gratuita.
@@ -271,6 +274,150 @@ a7fda1b01e	privacy.html	Hai domande sui tuoi dati?
 4a519616c6	privacy.html	Scrivici su WhatsApp al <a1>379 287 0887</a1> o via email a <a2>infocybershield5@gmail.com</a2>.
 46135430a9	privacy.html	© 2026 CyberShield · <a1>Home</a1>
 4a7a7eea8c	privacy.html	Come CyberShield raccoglie e tratta i dati personali di chi ci contatta: finalità, base giuridica, conservazione e diritti previsti dal GDPR.
+649e577c2d	crea-il-tuo-sito.html	Crea il tuo sito: preventivo in 10 domande | CyberShield
+3f8908afa1	crea-il-tuo-sito.html	<a1>Scrivici</a1>
+977fa8a586	crea-il-tuo-sito.html	Crea il tuo sito
+232f9abb4d	crea-il-tuo-sito.html	Costruisci il tuo sito in 10 domande
+d30d018f0b	crea-il-tuo-sito.html	Rispondi alle domande e guarda la bozza del tuo sito prendere forma. Alla fine vedi il prezzo e ci mandi il preventivo su WhatsApp: niente da pagare finché non ti confermiamo tutto.
+ed85d43e86	crea-il-tuo-sito.html	Come si chiama la tua attività?
+adbf486366	crea-il-tuo-sito.html	Lo mettiamo subito nella bozza, così vedi come viene.
+6cb012debc	crea-il-tuo-sito.html	Che tipo di attività è?
+297c2ecf53	crea-il-tuo-sito.html	Scegliamo foto e sezioni adatte al tuo lavoro.
+cfb24e9cfd	crea-il-tuo-sito.html	Ristorante, bar, pizzeria
+245d8191c2	crea-il-tuo-sito.html	Parrucchiere, estetica, barbiere
+5741340e1b	crea-il-tuo-sito.html	Negozio
+3f8e385073	crea-il-tuo-sito.html	Abbigliamento, alimentari, artigianato…
+6851ec7d2f	crea-il-tuo-sito.html	Studio professionale
+fc537ca17a	crea-il-tuo-sito.html	Avvocato, commercialista, medico, tecnico…
+7c86834f18	crea-il-tuo-sito.html	Altro
+9b650f5b6b	crea-il-tuo-sito.html	Palestra, B&B, associazione, artigiano…
+1d22c670f7	crea-il-tuo-sito.html	Che sito ti serve?
+8d2cfad8d2	crea-il-tuo-sito.html	È la scelta che conta di più sul prezzo.
+32cb330f43	crea-il-tuo-sito.html	Vetrina, 1 pagina
+1d7f3b9310	crea-il-tuo-sito.html	Tutto in una pagina: chi sei, cosa fai, orari, mappa, WhatsApp.
+c9f25995d5	crea-il-tuo-sito.html	Vetrina, fino a 5 pagine
+441cd665c6	crea-il-tuo-sito.html	Una pagina per ogni cosa: home, chi siamo, servizi, contatti…
+2001ee8e24	crea-il-tuo-sito.html	Con prenotazioni
+0579554b6d	crea-il-tuo-sito.html	I clienti prenotano tavolo o appuntamento da soli, giorno e ora.
+7ecdea10eb	crea-il-tuo-sito.html	Negozio online (e-commerce)
+374f9c72ad	crea-il-tuo-sito.html	Vendi online fino a 30 prodotti, con carrello e pagamento.
+4c3d2201ec	crea-il-tuo-sito.html	Che stile ti piace?
+0508427078	crea-il-tuo-sito.html	Colori e atmosfera del sito. Incluso nel prezzo.
+00b6d356bb	crea-il-tuo-sito.html	Caldo e accogliente
+306a1487b8	crea-il-tuo-sito.html	Toni terra, perfetto per cucina e artigianato.
+9b55f2e12c	crea-il-tuo-sito.html	Elegante e scuro
+9a217ac211	crea-il-tuo-sito.html	Nero e oro, per locali e saloni curati.
+8f528dfd44	crea-il-tuo-sito.html	Fresco e pulito
+d4a025384e	crea-il-tuo-sito.html	Azzurro e bianco, per studi e servizi.
+3bfbb61517	crea-il-tuo-sito.html	Vivace e moderno
+60875643a1	crea-il-tuo-sito.html	Colori decisi, per negozi e attività giovani.
+dd9734ae58	crea-il-tuo-sito.html	Cosa vuoi aggiungere?
+e6c724c32c	crea-il-tuo-sito.html	Puoi sceglierne più di una, o nessuna.
+f45c59ea19	crea-il-tuo-sito.html	📸 Galleria foto
+8d15b8c8cd	crea-il-tuo-sito.html	Le foto del locale, dei piatti o dei lavori.
+ad07f872fc	crea-il-tuo-sito.html	⭐ Recensioni Google
+91312c37db	crea-il-tuo-sito.html	Le recensioni dei clienti, sempre aggiornate sul sito.
+ea059f4fc3	crea-il-tuo-sito.html	📰 Blog / novità
+4f3fbb705e	crea-il-tuo-sito.html	Per pubblicare eventi, offerte e notizie quando vuoi.
+9d5e49da00	crea-il-tuo-sito.html	Hai già un logo?
+46fe2179b0	crea-il-tuo-sito.html	Se non ce l'hai te lo disegniamo noi, semplice e riconoscibile.
+1b4f8ca8a2	crea-il-tuo-sito.html	Sì, ce l'ho
+33de3d36cb	crea-il-tuo-sito.html	Ce lo mandi e lo usiamo.
+3d03467b7b	crea-il-tuo-sito.html	incluso
+19198dc726	crea-il-tuo-sito.html	No, createlo voi
+ac78b300ea	crea-il-tuo-sito.html	Ti proponiamo 2 versioni.
+4896ce8f8a	crea-il-tuo-sito.html	Chi scrive i testi del sito?
+a0591f97bc	crea-il-tuo-sito.html	Testi chiari aiutano anche a farti trovare su Google.
+dc78b0456a	crea-il-tuo-sito.html	Li scrivo io
+88df629d3a	crea-il-tuo-sito.html	Ce li mandi e li impaginiamo.
+95ac2357c8	crea-il-tuo-sito.html	Scriveteli voi
+1695ecc443	crea-il-tuo-sito.html	Ci racconti la tua attività e li scriviamo noi.
+4a56dabc2f	crea-il-tuo-sito.html	In quali lingue?
+6b164cdda0	crea-il-tuo-sito.html	Utile se hai clienti turisti o stranieri.
+e8f3c56a16	crea-il-tuo-sito.html	🇮🇹 Solo italiano
+cf1d2a199f	crea-il-tuo-sito.html	🇮🇹 🇬🇧 Italiano e inglese
+368bb22cc5	crea-il-tuo-sito.html	🌍 3 lingue o più
+e42166a190	crea-il-tuo-sito.html	Vuoi comparire bene su Google Maps?
+5d79662909	crea-il-tuo-sito.html	Creiamo o sistemiamo la tua scheda Google: orari, foto, link al sito. È dove molti clienti ti cercano prima di venire.
+d6fecaf3d8	crea-il-tuo-sito.html	Sì, pensateci voi
+15ff60e28c	crea-il-tuo-sito.html	No grazie
+9c4cb4d779	crea-il-tuo-sito.html	Ce l'ho già a posto o non mi serve.
+d0bd88d8f8	crea-il-tuo-sito.html	Come vuoi gestire il sito dopo?
+07caed66ea	crea-il-tuo-sito.html	Con il piano mensile paghi meno subito e non devi pensare a nulla.
+ca2ce05085	crea-il-tuo-sito.html	🛡️ Ci pensate voi (consigliato)
+c60daf2df3	crea-il-tuo-sito.html	Hosting, dominio, backup, sicurezza e piccole modifiche inclusi. Disdici quando vuoi con 30 giorni di preavviso.
+d9635064a8	crea-il-tuo-sito.html	<span1></span1> subito + <span2></span2> al mese
+0bb1e413a3	crea-il-tuo-sito.html	🔑 Lo pago una volta e me lo gestisco
+1182689f41	crea-il-tuo-sito.html	Il sito è tuo. Aggiornamenti e backup restano a te.
+d9391efee5	crea-il-tuo-sito.html	<span1></span1> una tantum
+d9d7421002	crea-il-tuo-sito.html	La tua bozza è pronta
+fc97e87b54	crea-il-tuo-sito.html	Ecco il tuo sito e il prezzo
+836b3cc267	crea-il-tuo-sito.html	Questa è la bozza in base alle tue risposte. Mandaci il preventivo: ti rispondiamo in giornata e lo confermiamo per iscritto.
+66e04f6312	crea-il-tuo-sito.html	<span1>Da pagare subito</span1><b2></b2>
+7de14ffbf2	crea-il-tuo-sito.html	<span1>Al mese</span1><b2></b2>
+8c0a8f0e5e	crea-il-tuo-sito.html	💬 Invia il preventivo su WhatsApp
+7d946fbfa4	crea-il-tuo-sito.html	↺ Ricomincia
+0d7a2d993e	crea-il-tuo-sito.html	Come funziona il pagamento
+9230be4ef2	crea-il-tuo-sito.html	<b1>Ci mandi il preventivo</b1> su WhatsApp con il pulsante qui sopra.
+e1a325127d	crea-il-tuo-sito.html	<b1>Te lo confermiamo per iscritto</b1>, con tempi e prezzo definitivo.
+9dd433b09a	crea-il-tuo-sito.html	<b1>Paghi solo dopo la conferma</b1>, con PayPal: <a2>paypal.biz/CyberShieldTO</a2>
+714e1f410a	crea-il-tuo-sito.html	<a1>📱 WhatsApp 379 287 0887</a1> <a2>📞 Chiama 379 287 0887</a2>
+80597057e2	crea-il-tuo-sito.html	← Indietro
+7ea6758912	crea-il-tuo-sito.html	Avanti →
+f9b01c1a9b	crea-il-tuo-sito.html	<span1>Anteprima del tuo sito</span1><span2>si aggiorna mentre rispondi</span2>
+b14a085ea7	crea-il-tuo-sito.html	<span1>logo</span1> <span2>La tua attività</span2> <span3></span3> <span4>🛒<i5>2</i5></span4>
+0928d6d12f	crea-il-tuo-sito.html	La tua attività
+1af54aeb50	crea-il-tuo-sito.html	Il tuo sito, qui a Torino
+07c70593a2	crea-il-tuo-sito.html	💬 Scrivici su WhatsApp
+b0ffe8ce85	crea-il-tuo-sito.html	Chi siamo
+ac2bbd537b	crea-il-tuo-sito.html	Dal primo giorno lavoriamo con passione per offrire ai nostri clienti il meglio, con cura e attenzione.
+735f274481	crea-il-tuo-sito.html	Le pagine del sito
+7957cb2ee1	crea-il-tuo-sito.html	<span1>Home</span1><span2>Chi siamo</span2><span3>Servizi</span3><span4>Galleria</span4><span5>Contatti</span5>
+f30ccb7c06	crea-il-tuo-sito.html	📅 Prenota online
+1f74e32812	crea-il-tuo-sito.html	<span1>Gio 12:30</span1><span2>Gio 13:00</span2><span3>Gio 20:00</span3><span4>Ven 19:30</span4><span5>Ven 20:30</span5>
+a7b537e4a7	crea-il-tuo-sito.html	🛒 Acquista online
+bb7dbb0b5c	crea-il-tuo-sito.html	<i1></i1><span2>Prodotto <em3>+</em3></span2>
+28950ae95b	crea-il-tuo-sito.html	📸 Galleria
+47eca9c35d	crea-il-tuo-sito.html	⭐ Dicono di noi
+0e395568c5	crea-il-tuo-sito.html	<b1>★★★★★</b1>Bravissimi, torneremo!
+074176f426	crea-il-tuo-sito.html	<b1>★★★★★</b1>Gentili e professionali.
+c416466a56	crea-il-tuo-sito.html	📰 Novità
+0e18674bae	crea-il-tuo-sito.html	Dove siamo
+08bca71c09	crea-il-tuo-sito.html	<b1>La tua attività</b1>Torino<span2><br3/><em4>★★★★★</em4> su Google Maps</span2>
+984b347ff3	crea-il-tuo-sito.html	<span1>WhatsApp</span1><span2>Chiama</span2><span3>Mappa</span3>
+9edd6721ce	crea-il-tuo-sito.html	© 2026 <span1>La tua attività</span1><br2/><span3>🔒 Sito sicuro · HTTPS</span3>
+18e4432a97	crea-il-tuo-sito.html	<span1>Da pagare subito</span1><span2>—</span2>
+3da2866153	crea-il-tuo-sito.html	<span1>Al mese</span1><span2></span2>
+e178b2f2a8	crea-il-tuo-sito.html	Oppure con il piano mensile: <b1></b1> subito + <b2></b2> al mese
+d3d81667ad	crea-il-tuo-sito.html	Prezzo indicativo, + IVA se dovuta. Te lo confermiamo per iscritto prima di qualsiasi pagamento.
+b8da939b5e	crea-il-tuo-sito.html	<span1>al mese</span1> <span2>nessuna</span2> <span3>nessun canone</span3> <span4>Ciao Riccardo, ho creato il mio sito sul vostro configuratore. Ecco il preventivo:</span4> <span5>Da pagare subito</span5> <span6>Me lo confermate?</span6> <span7>Scegli una risposta per andare avanti</span7> <span8>Avanti →</span8> <span9>Home|Chi siamo|Servizi|Contatti</span9> <span10>Home|Prenota|Contatti</span10> <span11>Home|Negozio|Carrello|Contatti</span11> <span12>👁 Guarda la bozza</span12> <span13>↑ Torna alle domande</span13> <span14>Vedi la bozza finita →</span14>
+0657e99d3a	crea-il-tuo-sito.html	<span1>👁 Guarda la bozza</span1><b2>—</b2>
+6ee62214d8	crea-il-tuo-sito.html	Rispondi a 10 domande, guarda la bozza del tuo sito prendere forma e scopri subito quanto costa. Siti web per attività di Torino.
+f6a1c2ed38	crea-il-tuo-sito.html	Rispondi a 10 domande, guarda la bozza del tuo sito prendere forma e scopri subito quanto costa.
+09fcc3002a	crea-il-tuo-sito.html	CyberShield — crea il tuo sito e ricevi il preventivo.
+7b8d1c2d2d	crea-il-tuo-sito.html	Ciao Riccardo, ho una domanda sul mio sito.
+c0289e9889	crea-il-tuo-sito.html	Nome
+c9772c60b8	crea-il-tuo-sito.html	Es. Trattoria da Mario
+06836cd2b0	crea-il-tuo-sito.html	Attività
+1b35b2e385	crea-il-tuo-sito.html	Cucina di casa, nel cuore di Torino
+ff2bfdd16a	crea-il-tuo-sito.html	Esempio: trattoria con forno a legna
+f9c7eed407	crea-il-tuo-sito.html	Il tuo stile, curato nei dettagli
+bacc93da3d	crea-il-tuo-sito.html	Trattamenti e prezzi
+ddc7234e44	crea-il-tuo-sito.html	Esempio: salone da barbiere
+4dd9b79865	crea-il-tuo-sito.html	Qualità e consigli, a due passi da te
+880dc795b5	crea-il-tuo-sito.html	I nostri prodotti
+e532517182	crea-il-tuo-sito.html	Professionisti al tuo fianco
+04e06f3754	crea-il-tuo-sito.html	Servizi
+a4d2057ac1	crea-il-tuo-sito.html	Benvenuti, siamo qui per te
+2917814202	crea-il-tuo-sito.html	Tipo di sito
+d330a2d0db	crea-il-tuo-sito.html	Stile
+430debee6f	crea-il-tuo-sito.html	Sezioni extra
+8c2857a9ad	crea-il-tuo-sito.html	Logo
+4f4468491d	crea-il-tuo-sito.html	Testi
+5e854e9d31	crea-il-tuo-sito.html	Lingue
+628a55d466	crea-il-tuo-sito.html	Scheda Google Maps
+be37bdbb36	crea-il-tuo-sito.html	Gestione
+057d9eed6e	crea-il-tuo-sito.html	Anteprima del tuo sito
 334f894a76	servizi/assistenza-pc.html	Assistenza PC base | CyberShield
 c446f3c84d	servizi/assistenza-pc.html	← Tutti i servizi
 b03f0a2e16	servizi/assistenza-pc.html	<span1></span1> Assistenza di base
