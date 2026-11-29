@@ -14,10 +14,10 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 BASE = "https://www.cybershield1.store/"
 LANGS = [("it", "Italiano"), ("en", "English"), ("fr", "Français"), ("es", "Español"), ("de", "Deutsch")]
 LOCALE = {"it": "it_IT", "en": "en_GB", "fr": "fr_FR", "es": "es_ES", "de": "de_DE"}
-PAGES = ["index.html", "privacy.html"] + sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "servizi", "*.html")))
+PAGES = ["index.html", "privacy.html", "crea-il-tuo-sito.html"] + sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "servizi", "*.html")))
 INLINE = {"a", "abbr", "b", "br", "code", "em", "i", "mark", "small", "span", "strong", "sub", "sup", "u", "s", "time", "kbd", "q", "cite", "wbr"}
 SKIP = {"script", "style", "svg", "noscript", "template", "code"}
-ATTRS = ["alt", "title", "aria-label", "placeholder", "data-plan"]
+ATTRS = ["alt", "title", "aria-label", "placeholder", "data-plan", "data-claim", "data-sec", "data-sum"]
 META = {"description", "og:title", "og:description", "og:image:alt", "twitter:title", "twitter:description", "twitter:image:alt"}
 # testi dentro gli script JS (letterali esatti)
 JS = ["'Ciao, sono interessato a \"'", "'. Possiamo parlarne?'", "['Controllo online','Backup','Sicurezza','Sito']"]
