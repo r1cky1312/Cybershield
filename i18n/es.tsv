@@ -712,3 +712,4 @@ d330a2d0db	Estilo
 628a55d466	Ficha de Google Maps
 be37bdbb36	Gestión
 057d9eed6e	Vista previa de tu web
+94b4b02f11	Para saber cuántas personas están visitando el sitio en un momento dado, cada página envía cada 20 segundos una señal anónima con la página abierta, el sitio desde el que llegaste y el idioma del navegador. La ciudad y el país aproximados se obtienen de tu dirección de red, que <strong1>no se guarda</strong1>: cada visitante es un código aleatorio que cambia cada día, y los datos se borran en un plazo de 3 días. No usamos cookies y, si tu navegador envía la señal «Do Not Track» o «Global Privacy Control», no se realiza el recuento.
