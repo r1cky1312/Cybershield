@@ -712,3 +712,4 @@ d330a2d0db	Style
 628a55d466	Fiche Google Maps
 be37bdbb36	Gestion
 057d9eed6e	Aperçu de votre site
+94b4b02f11	Pour savoir combien de personnes visitent le site à un moment donné, chaque page envoie toutes les 20 secondes un signal anonyme avec la page ouverte, le site d’où vous venez et la langue du navigateur. La ville et le pays approximatifs sont déduits de votre adresse réseau, qui <strong1>n’est pas enregistrée</strong1> : chaque visiteur est un code aléatoire qui change chaque jour, et les données sont supprimées sous 3 jours. Nous n’utilisons pas de cookies et, si votre navigateur envoie le signal « Do Not Track » ou « Global Privacy Control », aucun comptage n’a lieu.
