@@ -5,6 +5,7 @@
 88699764f4	index.html	<a1>Assistenza PC</a1>
 07b2cdbc78	index.html	<a1>Prezzi</a1>
 3c8417ef2a	index.html	<a1>Crea il tuo sito</a1>
+aaadf06935	index.html	<a1>App</a1>
 d72e6aeabe	index.html	<a1>Analisi gratuita</a1>
 b9573f9431	index.html	<span1></span1> Per ristoranti, negozi, studi e artigiani di Torino
 2aca697d03	index.html	Siti web per attività di Torino, <span1>pronti in pochi giorni.</span1>
@@ -51,6 +52,10 @@ f6eede10d2	index.html	Audit del sito esistente
 65922fd31a	index.html	Hai già un sito? Lo analizziamo e ti mostriamo, in modo semplice, cosa non va e come sistemarlo.
 c3479082b3	index.html	Vendita online
 6a7ebd1671	index.html	Un piccolo e-commerce con pagamenti sicuri per prodotti tipici, vini o servizi prenotabili.
+55112a2ed1	index.html	Novità · offerta fino al 31 gennaio
+eef77ecacb	index.html	Il tuo sito ora diventa anche un'app
+2b5c845d42	index.html	Prenotazioni, menu e ordini, carta fedeltà e notifiche: i clienti la installano dal sito con un tocco, senza store. <b1>Sito + App a 690 €</b1> invece di 880 €.
+4920d8b806	index.html	📱 Scopri l'app →
 4ec70b1a6a	index.html	Anche assistenza PC
 9900892c5c	index.html	Virus, PC lento, Wi-Fi o un account rubato?
 239c7c3e23	index.html	Interveniamo anche su computer e dispositivi, spesso da remoto, con un prezzo fisso detto prima.
@@ -157,13 +162,15 @@ da2e18dfa0	index.html	Scansione header e vulnerabilità note
 28141928b5	index.html	Richiedi Sicurezza
 6e33b1f5d0	index.html	<b1>Vuoi sapere quanto costa il tuo sito?</b1><span2>Rispondi a 10 domande e guarda la bozza prendere forma, con il prezzo esatto.</span2>
 5a77431fb6	index.html	🧩 Crea il tuo sito
+3608015f07	index.html	<b1>Novità: Sito + App a 690 € invece di 880 €</b1><span2>Prenotazioni, ordini, carta fedeltà e notifiche in un'app che si installa dal sito. Offerta valida fino al 31 gennaio 2027.</span2>
+af2c6702bd	index.html	📱 Vedi l'offerta
 68d8240873	index.html	Prezzi indicativi per siti vetrina. Per e-commerce e prenotazioni calcola il prezzo con il configuratore; per esigenze particolari prepariamo un preventivo dedicato. Prezzi + IVA se dovuta.
 769748b89b	index.html	Condizioni in breve
 c3846a0d3f	index.html	<b1>Paghi dopo il preventivo.</b1> Prima ne parliamo, poi ricevi un preventivo scritto e paghi solo se ti convince.
 c23b90471d	index.html	<b1>Disdetta.</b1> I piani mensili non hanno vincoli di durata: si disdicono quando vuoi, con 30 giorni di preavviso.
 1f563564ce	index.html	<b1>Dominio.</b1> È intestato a te, anche quando è incluso nel piano mensile. Se vuoi andartene ti consegniamo i file e ti aiutiamo nel passaggio.
 e768cab989	index.html	<b1>Sito Start.</b1> Dopo la consegna, aggiornamenti, backup e controllo online non sono inclusi: puoi aggiungerli con il piano Solo Sicurezza.
-7abf538604	index.html	<b1>Non inclusi nei prezzi.</b1> E-commerce, prenotazioni online e funzioni particolari: preventivo a parte.
+e5d1d30767	index.html	<b1>Non inclusi nei prezzi.</b1> E-commerce e funzioni particolari: preventivo a parte. Prenotazioni, ordini e carta fedeltà sono nell'<a2>offerta Sito + App</a2>.
 e1453b0ae2	index.html	Gratis, senza impegno
 7b6cce0627	index.html	Quanto è sano il tuo sito oggi?
 8f106dc5e6	index.html	Ti mandiamo un breve report in italiano, senza gergo tecnico, con i problemi trovati e come risolverli.
@@ -419,6 +426,87 @@ d330a2d0db	crea-il-tuo-sito.html	Stile
 628a55d466	crea-il-tuo-sito.html	Scheda Google Maps
 be37bdbb36	crea-il-tuo-sito.html	Gestione
 057d9eed6e	crea-il-tuo-sito.html	Anteprima del tuo sito
+69a02c9c24	app-per-attivita.html	App per la tua attività: prenotazioni, ordini e fedeltà | CyberShield
+6e0427bf6f	app-per-attivita.html	<a1>← Torna al sito</a1>
+5974c69271	app-per-attivita.html	<b1>NOVITÀ</b1> Sito + App a 690 € <span2>880 €</span2> fino al 31 gennaio
+c0250621d4	app-per-attivita.html	<span1></span1> App per la tua attività
+36027708e2	app-per-attivita.html	La tua attività in un'app, sul telefono dei tuoi clienti
+5e39525bb2	app-per-attivita.html	Prenotazioni, menu e ordini, carta fedeltà e notifiche: un'app che i clienti installano dal tuo sito con un tocco, senza passare dagli store.
+b37fab5af9	app-per-attivita.html	<a1>💬 Voglio l'offerta Sito + App</a1> <a2>Vedi i prezzi</a2>
+74e9afc6aa	app-per-attivita.html	App da <b1>490 €</b1> · con il sito <b2>690 €</b2> invece di 880 €
+b244e374ac	app-per-attivita.html	<span1></span1><span2><b3>La tua attività</b3>Oggi caffè + cornetto a 2 €! ☕</span2>
+1bc3e755dc	app-per-attivita.html	<small1>Benvenuto</small1><strong2>La tua attività</strong2>
+ccd182385b	app-per-attivita.html	📅 Prenota <span1>Ven 9</span1>
+08b1c0399e	app-per-attivita.html	⭐ Carta fedeltà <span1>7/10</span1>
+375b664e0e	app-per-attivita.html	🍕 Ordina <span1>asporto</span1>
+2455bb9945	app-per-attivita.html	Margherita · Diavola · Capricciosa
+73e798cac9	app-per-attivita.html	<span1><em2>🏠</em2>Home</span1><span3><em4>📅</em4>Prenota</span3><span5><em6>🛍️</em6>Ordina</span5><span7><em8>⭐</em8>Fedeltà</span7>
+d096a2e818	app-per-attivita.html	<span1></span1> Cosa fa
+fc1ab7b523	app-per-attivita.html	Quattro cose che fanno tornare i clienti
+63abf2ee11	app-per-attivita.html	Scegli le funzioni che servono alla tua attività: l'app si costruisce attorno a come lavori tu.
+5e7eb4ba0e	app-per-attivita.html	Prenotazioni
+e7cac50c63	app-per-attivita.html	Il cliente sceglie giorno e ora tra quelli liberi e tu ricevi la prenotazione sul telefono. Perfetta per barbieri, estetiste e toelettature.
+18a4b6b42b	app-per-attivita.html	Menu e ordini
+d8e170eb53	app-per-attivita.html	Menu sempre aggiornato, con foto e prezzi, e ordini da asporto o al tavolo. Ideale per bar, pizzerie e ristoranti.
+87a07505b6	app-per-attivita.html	Carta fedeltà
+976f770e66	app-per-attivita.html	Timbri digitali al posto dei cartoncini che si perdono: al decimo caffè o taglio, uno in regalo.
+6c49e27079	app-per-attivita.html	Notifiche e promo
+3d8cee7265	app-per-attivita.html	Un avviso sul telefono dei clienti per un'offerta, una chiusura o una novità. Niente volantini, niente spese di stampa.
+b5ec08043a	app-per-attivita.html	<span1></span1> Senza store
+955f100fa2	app-per-attivita.html	Si installa dal sito, con un tocco
+19ed56da30	app-per-attivita.html	È un'app web installabile: il cliente apre il tuo sito, tocca «Aggiungi alla schermata Home» e trova la tua icona accanto alle altre app.
+0690559bb4	app-per-attivita.html	Niente download dagli store
+4a19841633	app-per-attivita.html	Nessuna attesa di approvazione e nessun account sviluppatore da pagare ogni anno.
+d604565166	app-per-attivita.html	Funziona su Android e iPhone
+9a737c8140	app-per-attivita.html	Una sola app per tutti i telefoni, sempre aggiornata: quando cambi il menu, lo vedono tutti subito.
+6236105f28	app-per-attivita.html	Leggera e veloce
+b8527087a9	app-per-attivita.html	Occupa pochissimo spazio e si apre in un attimo, anche con poca connessione.
+8ab900371b	app-per-attivita.html	Collegata al tuo sito
+43b6dc59e4	app-per-attivita.html	Stesso stile, stessi colori e stesso indirizzo: chi ti trova su Google ti ritrova nell'app.
+26e7b2676e	app-per-attivita.html	<span1></span1> Prezzi
+c5be477508	app-per-attivita.html	Offerta di lancio fino al 31 gennaio 2027
+fce9f28483	app-per-attivita.html	Prezzi chiari e scritti prima. Paghi solo dopo il preventivo, se ti convince.
+504c91780e	app-per-attivita.html	Solo App
+734ac32bda	app-per-attivita.html	Hai già un sito e vuoi aggiungere l'app.
+69f5dd8fd9	app-per-attivita.html	490 € <small1>una tantum</small1>
+b076ceb4d2	app-per-attivita.html	App installabile dal tuo sito
+cc876055b2	app-per-attivita.html	Le funzioni che scegli tra le quattro
+fcd49aecbf	app-per-attivita.html	Icona e colori della tua attività
+5e56e9c5b8	app-per-attivita.html	Spiegazione semplice per usarla
+9860d6ec6c	app-per-attivita.html	Chiedi l'app
+673f612685	app-per-attivita.html	Sito + App
+4138c88978	app-per-attivita.html	Il sito professionale e la sua app, insieme.
+f4d4b21ba4	app-per-attivita.html	690 € <small1><span2>880 €</span2> una tantum</small1>
+a125796815	app-per-attivita.html	Risparmi 190 € fino al 31/01/2027
+cd0ba4fffc	app-per-attivita.html	Sito su misura, ottimizzato per smartphone
+cc0735ec2b	app-per-attivita.html	App installabile collegata al sito
+2bae925ff1	app-per-attivita.html	Prenotazioni, ordini, fedeltà e notifiche: scegli tu
+908f89f290	app-per-attivita.html	Pulsanti WhatsApp, chiamata e mappa
+8c8ec34119	app-per-attivita.html	Certificato HTTPS incluso
+4889b80176	app-per-attivita.html	💬 Voglio l'offerta
+642cb373c0	app-per-attivita.html	<span1>✓</span1> Paghi dopo il preventivo scritto, non prima
+8e1a24637f	app-per-attivita.html	<span1>✓</span1> Il dominio e i dati dei tuoi clienti restano tuoi
+0982c14ca5	app-per-attivita.html	<span1>✓</span1> Hai il piano Sito + Protezione? Chiedici il prezzo per aggiungere l'app
+275e980870	app-per-attivita.html	<strong1>Nota onesta:</strong1> il telefono in alto è un esempio grafico, non l'app di un cliente reale. Pagamenti online, gestionali esterni o funzioni particolari si valutano a parte e il loro costo è scritto nel preventivo. Su iPhone le notifiche arrivano a chi ha aggiunto l'app alla schermata Home (da iOS 16.4 in poi). Prezzi + IVA se dovuta.
+626547952f	app-per-attivita.html	<span1></span1> Domande
+02ec6aaae6	app-per-attivita.html	Domande frequenti sull'app
+b224c7aa50	app-per-attivita.html	I miei clienti devono scaricarla da Google Play o App Store?
+ba9f08dbe3	app-per-attivita.html	No. La installano dal tuo sito con «Aggiungi alla schermata Home»: in pochi secondi trovano l'icona sul telefono, senza store.
+0620ccbc6e	app-per-attivita.html	Come ricevo prenotazioni e ordini?
+2958a3460a	app-per-attivita.html	Sul tuo telefono, nel modo più comodo per te: notifica, email o WhatsApp. Lo decidiamo insieme prima di iniziare.
+43029ec8e4	app-per-attivita.html	Posso cambiare menu, orari e offerte da solo?
+071f7e854a	app-per-attivita.html	Sì, ti spieghiamo come farlo in modo semplice. Se preferisci, ci scrivi e lo cambiamo noi.
+4c318eddbc	app-per-attivita.html	Cosa succede dopo il 31 gennaio?
+2b33162308	app-per-attivita.html	L'offerta Sito + App a 690 € vale per le richieste arrivate entro il 31 gennaio 2027. Dopo torna al prezzo pieno di 880 €.
+d77e94cfd7	app-per-attivita.html	<a1>💬 Chiedi se fa per te</a1> <a2>🧩 Crea prima il tuo sito</a2>
+12cc0a6716	app-per-attivita.html	© 2026 CyberShield di Riccardo Apicella — Torino
+f6b9d31bcb	app-per-attivita.html	<a1>WhatsApp</a1> · <a2>Email</a2> · <a3>Home</a3>
+f3f2efe83d	app-per-attivita.html	Un'app per la tua attività che i clienti installano dal sito con un tocco: prenotazioni, menu e ordini, carta fedeltà e notifiche. Offerta di lancio: Sito + App a 690 € invece di 880 € fino al 31 gennaio.
+f6877b2030	app-per-attivita.html	App per la tua attività | CyberShield
+21680fed99	app-per-attivita.html	Prenotazioni, menu e ordini, carta fedeltà e notifiche in un'app che si installa dal sito, senza store. Sito + App a 690 € invece di 880 € fino al 31 gennaio.
+85da8260e3	app-per-attivita.html	Ciao Riccardo, mi interessa l'offerta Sito + App a 690 €.
+c43db58f96	app-per-attivita.html	Ciao Riccardo, ho già un sito e vorrei aggiungere l'app da 490 €.
+1b72231dd6	app-per-attivita.html	Ciao Riccardo, vorrei capire se l'app serve alla mia attività.
 334f894a76	servizi/assistenza-pc.html	Assistenza PC base | CyberShield
 c446f3c84d	servizi/assistenza-pc.html	← Tutti i servizi
 b03f0a2e16	servizi/assistenza-pc.html	<span1></span1> Assistenza di base
@@ -453,8 +541,6 @@ d2352e8ad3	servizi/assistenza-pc.html	La porta d'ingresso più semplice: utile a
 c2a7f73a7a	servizi/assistenza-pc.html	<span1>✓</span1> Prezzo comunicato prima, nessuna sorpresa in fattura
 8c0dbf2fb1	servizi/assistenza-pc.html	<span1>✓</span1> Lo facciamo solo con il tuo consenso esplicito
 27deb896e5	servizi/assistenza-pc.html	<span1>✓</span1> Interveniamo in giornata o su appuntamento
-12cc0a6716	servizi/assistenza-pc.html	© 2026 CyberShield di Riccardo Apicella — Torino
-f6b9d31bcb	servizi/assistenza-pc.html	<a1>WhatsApp</a1> · <a2>Email</a2> · <a3>Home</a3>
 725055b653	servizi/assistenza-pc.html	Installazioni, aggiornamenti, stampanti: assistenza PC di base per piccole attività, da remoto o in sede.
 d1c22867a2	servizi/assistenza-pc.html	Ciao, avrei bisogno di una mano con il mio PC (installazioni/aggiornamenti/stampante).
 800a65a485	servizi/automazioni-su-misura.html	Automazioni e script su misura | CyberShield
