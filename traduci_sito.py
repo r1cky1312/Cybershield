@@ -143,9 +143,10 @@ CSS = """<style id="cs-lang-css">
 .cs-lang-menu a[aria-current]{color:#38bdf8!important}
 nav{display:flex;align-items:center;gap:18px}
 .cs-right{display:flex;align-items:center;gap:16px}
-@media(max-width:1000px){nav .cs-lang{order:-1}}
-@media(min-width:861px) and (max-width:1000px){.burger{display:block!important}nav ul{display:none!important;position:absolute;top:68px;left:0;right:0;background:var(--bg2);border-bottom:1px solid var(--line);flex-direction:column;padding:20px;gap:18px!important;align-items:flex-start}nav ul.open{display:flex!important}}
-@media(min-width:861px) and (max-width:1180px){nav ul{gap:16px!important}nav a{font-size:.86rem!important}nav .btn-sm{padding:8px 12px!important}nav{gap:12px}}
+.logo{flex-shrink:0;margin-right:24px}nav a,nav .btn-sm{white-space:nowrap}
+@media(max-width:1279px){nav .cs-lang{order:-1}}
+@media(min-width:861px) and (max-width:1279px){.burger{display:block!important}nav ul{display:none!important;position:absolute;top:68px;left:0;right:0;background:var(--bg2);border-bottom:1px solid var(--line);flex-direction:column;padding:20px;gap:18px!important;align-items:flex-start}nav ul.open{display:flex!important}}
+@media(min-width:1280px){nav ul{gap:18px!important}nav a{font-size:.88rem!important}nav .btn-sm{padding:8px 14px!important}nav{gap:14px}}
 @media(max-width:420px){.cs-right .back{display:none}}
 </style>"""
 JSCODE = """<script id="cs-lang-js">(function(){document.querySelectorAll('[data-cs-lang]').forEach(function(w){var b=w.querySelector('button');
