@@ -156,15 +156,19 @@ document.addEventListener('click',function(e){if(!w.contains(e.target))set(false
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){set(false)}});
 w.querySelectorAll('a[hreflang]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('cs-lang',a.getAttribute('hreflang'))}catch(_){}})});});})();</script>"""
 
+def pulito(page):
+    """Un solo indirizzo per pagina: index.html -> "", servizi/index.html -> "servizi/"."""
+    return re.sub(r"(^|/)index\.html$", r"\1", page)
+
 def rel_up(page, lang): return "../" * (page.count("/") + (lang != "it"))
 def url_of(page, lang):
-    p = "" if page == "index.html" else page
+    p = pulito(page)
     return BASE + ("" if lang == "it" else lang + "/") + p
 
 def switcher(page, cur):
     up = rel_up(page, cur)
     items = "".join(
-        f'<li><a role="menuitem" href="{up}{"" if c == "it" else c + "/"}{page}" hreflang="{c}" lang="{c}"'
+        f'<li><a role="menuitem" href="{(up + ("" if c == "it" else c + "/") + pulito(page)) or "./"}" hreflang="{c}" lang="{c}"'
         f'{" aria-current=\"true\"" if c == cur else ""}>{n}<small>{c.upper()}</small></a></li>' for c, n in LANGS)
     return (f'<div class="cs-lang" data-cs-lang data-noi18n><button type="button" class="cs-lang-btn" aria-haspopup="true" '
             f'aria-expanded="false" aria-label="Lingua / Language">{GLOBE}<span>{cur.upper()}</span><span class="chev">{CHEV}</span></button>'
@@ -173,6 +177,35 @@ def switcher(page, cur):
 def head_tags(page, cur):
     t = "".join(f'<link rel="alternate" hreflang="{c}" href="{url_of(page, c)}">' for c, _ in LANGS)
     return t + f'<link rel="alternate" hreflang="x-default" href="{url_of(page, "it")}">'
+
+def dati_strutturati(soup, page, cur):
+    """JSON-LD preso dai testi della pagina: in home il nome del sito, nelle altre percorso e servizio."""
+    nome = lambda s: re.sub(r",[^,]*\d.*$", "", s.title.get_text().split("|")[0].strip())  # senza "da 490 €"
+    if page == "index.html":
+        graph = [{"@type": "WebSite", "@id": BASE + "#website", "name": "CyberShield", "url": BASE,
+                  "publisher": {"@id": BASE + "#business"}}]
+    else:
+        passi = [("CyberShield", url_of("index.html", cur))]
+        if page.startswith("servizi/") and page != "servizi/index.html":
+            passi.append((NOME_SERVIZI[cur], url_of("servizi/index.html", cur)))
+        passi.append((nome(soup), url_of(page, cur)))
+        graph = [{"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": i, "name": n, "item": u} for i, (n, u) in enumerate(passi, 1)]}]
+        if page == "app-per-attivita.html" or (page.startswith("servizi/") and page != "servizi/index.html"):
+            srv = {"@type": "Service", "name": nome(soup), "url": url_of(page, cur),
+                   "description": soup.select_one("meta[name=description]")["content"],
+                   "provider": {"@type": "ProfessionalService", "@id": BASE + "#business", "name": "CyberShield", "url": BASE},
+                   "areaServed": {"@type": "City", "name": "Torino"}}
+            tag = soup.select_one(".price-tag b")
+            m = re.search(r"\d+", tag.get_text()) if tag else None
+            if m:  # prezzo "a partire da" scritto nella pagina
+                srv["offers"] = {"@type": "Offer", "priceSpecification": {
+                    "@type": "PriceSpecification", "minPrice": int(m.group()), "priceCurrency": "EUR"}}
+            graph.append(srv)
+    return ('<script type="application/ld+json" class="cs-ld">'
+            + json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False).replace("</", "<\\/") + "</script>")
+
+NOME_SERVIZI = {"it": "Assistenza PC", "en": "PC support", "fr": "Assistance PC", "es": "Asistencia PC", "de": "PC-Hilfe"}
 
 def inject(soup, page, cur):
     for x in soup.select(".cs-lang, #cs-lang-css, #cs-lang-js, link[rel=alternate][hreflang]"): x.decompose()
@@ -183,7 +216,7 @@ def inject(soup, page, cur):
     else:
         back = soup.select_one("header .back")
         wrap = soup.new_tag("div", attrs={"class": "cs-right"}); back.wrap(wrap); wrap.append(sw)
-    soup.head.append(BeautifulSoup(CSS + head_tags(page, cur), "html.parser"))
+    soup.head.append(BeautifulSoup(CSS + head_tags(page, cur) + dati_strutturati(soup, page, cur), "html.parser"))
     soup.body.append(BeautifulSoup(JSCODE, "html.parser"))
 
 def set_meta(soup, page, cur):
@@ -202,7 +235,7 @@ def fix_paths(soup):
     def fix(v):
         if not v or re.match(r"^([a-z]+:|/|#|\.\./\.\./)", v): return v
         base = v.split("#")[0].split("?")[0]
-        if base.endswith(".html") or base == "": return v
+        if base.endswith((".html", "/")) or base == "": return v
         return "../" + v
     for el in soup.find_all(True):
         for a in ("src", "href", "poster"):
@@ -236,12 +269,13 @@ def wrap_m(x): return "<!--cs-lang-->" + x + "<!--/cs-lang-->"
 def inject_text(src, page):
     """Pagina italiana: inserimento chirurgico tra marcatori, il resto del file resta identico."""
     src = MARK.sub("", src)
+    ld = dati_strutturati(BeautifulSoup(src, "html.parser"), page, "it")
     sw = switcher(page, "it")
     if re.search(r"<header>.*?</nav>", src, re.S):
         src = re.sub(r"(<header>.*?)(</nav>)", lambda m: m.group(1) + wrap_m(sw) + m.group(2), src, count=1, flags=re.S)
     else:
         src = re.sub(r'(<a class="back"[^>]*>.*?</a>)', lambda m: wrap_m('<div class="cs-right">') + m.group(1) + wrap_m(sw + "</div>"), src, count=1, flags=re.S)
-    src = src.replace("</head>", wrap_m(CSS + head_tags(page, "it")) + "</head>", 1)
+    src = src.replace("</head>", wrap_m(CSS + head_tags(page, "it") + ld) + "</head>", 1)
     src = src.replace("</body>", wrap_m(JSCODE) + "</body>", 1)
     return re.sub(r'"availableLanguage":\s*("[^"]*"|\[[^\]]*\])',
                   '"availableLanguage": ["Italian", "English", "French", "Spanish", "German"]', src)
