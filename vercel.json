@@ -1,4 +1,10 @@
 {
+  "redirects": [
+    { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/servizi/index.html", "destination": "/servizi/", "permanent": true },
+    { "source": "/:lingua(en|fr|es|de)/index.html", "destination": "/:lingua/", "permanent": true },
+    { "source": "/:lingua(en|fr|es|de)/servizi/index.html", "destination": "/:lingua/servizi/", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/(.*)",
