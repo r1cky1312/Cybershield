@@ -5,7 +5,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>CyberShield | Sites web pour les commerces de Turin, dès 390 €</title>
-<meta content="Sites web sur mesure pour les restaurants, boutiques et cabinets de Turin : rapides sur smartphone, sécurisés et prêts en quelques jours, dès 390 €. Analyse gratuite sur WhatsApp." name="description"/>
+<meta content="Sites web sur mesure pour les restaurants, boutiques et cabinets de Turin : rapides sur smartphone, sécurisés et prêts en quelques jours, dès 390 €. Devis gratuit sur WhatsApp." name="description"/>
 <meta content="#070b14" name="theme-color"/>
 <!-- Indirizzo ufficiale del sito: verifica che corrisponda al dominio dove è realmente pubblicato -->
 <link href="https://www.cybershield1.store/fr/" rel="canonical"/>
@@ -22,7 +22,7 @@
 <meta content="CyberShield — sites web pour les commerces de Turin, prêts en quelques jours, dès 390 €." property="og:image:alt"/>
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="CyberShield | Sites web pour les commerces de Turin, dès 390 €" name="twitter:title"/>
-<meta content="Le site de votre commerce à Turin, prêt en quelques jours, dès 390 €. Analyse gratuite sur WhatsApp." name="twitter:description"/>
+<meta content="Le site de votre commerce à Turin, prêt en quelques jours, dès 390 €. Devis gratuit sur WhatsApp." name="twitter:description"/>
 <meta content="https://www.cybershield1.store/assets/img/share.jpg" name="twitter:image"/>
 <link href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'&gt;&lt;path d='M32 4 8 14v16c0 14 10 26 24 30 14-4 24-16 24-30V14z' fill='%2338bdf8'/&gt;&lt;path d='m22 32 7 7 14-15' stroke='%23070b14' stroke-width='6' fill='none' stroke-linecap='round' stroke-linejoin='round'/&gt;&lt;/svg&gt;" rel="icon"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500&amp;family=Jost:wght@400;500&amp;display=swap" media="print" onload="this.media='all'" rel="stylesheet"/>
@@ -120,6 +120,8 @@ nav a:hover{color:var(--text)}
 .plan .for{color:var(--muted);font-size:.88rem;margin:4px 0 18px;min-height:40px}
 .amount{font-size:2.6rem;font-weight:800;letter-spacing:-.03em}
 .amount small{font-size:.95rem;color:var(--muted);font-weight:500;letter-spacing:0}
+.iva{color:var(--muted);font-size:.78rem;margin-top:2px}
+.val-tag{width:max-content;margin:18px auto -8px}
 .setup{color:var(--muted);font-size:.86rem;margin:2px 0 20px}
 .plan ul{list-style:none;margin-bottom:26px;flex:1}
 .plan li{padding:7px 0 7px 26px;position:relative;font-size:.93rem;color:#cdd8ee}
@@ -243,8 +245,6 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--muted);font-s
 .rev .st{color:#fbbf24;letter-spacing:.1em;margin-bottom:10px}
 .rev p{color:#cdd8ee;font-size:.97rem;margin-bottom:14px}
 .rev b{display:block}.rev small{color:var(--muted)}
-.first{margin-top:34px;display:grid;gap:12px;justify-items:center;text-align:center;background:linear-gradient(135deg,#0f2240,#14143a);border:1px solid rgba(99,102,241,.4);border-radius:24px;padding:40px 26px}
-.first p{color:var(--muted);max-width:640px}
 
 /* reveal */
 .rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
@@ -284,6 +284,7 @@ h2{font-size:clamp(2rem,4.4vw,3.2rem);font-weight:700;letter-spacing:-.03em}
 section{padding:96px 0}
 header{top:env(safe-area-inset-top,0px)}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--bg)}
+.wa.off{opacity:0;visibility:hidden;pointer-events:none}
 .wa{bottom:calc(18px + env(safe-area-inset-bottom,0px));right:calc(18px + env(safe-area-inset-right,0px))}
 .btn-primary{box-shadow:0 10px 34px -8px rgba(56,189,248,.6)}
 .card,.step,.rev{position:relative;overflow:hidden;background:linear-gradient(165deg,rgba(255,255,255,.055),rgba(255,255,255,.012) 62%),var(--card)}
@@ -315,14 +316,14 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 @media(max-width:899px){
   .sx-in{display:block;min-height:0}
-  .sx-stage{position:absolute;left:0;right:0;top:0;height:47%}
-  .sx-copy{position:absolute;left:0;right:0;bottom:0;height:53%;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+  .sx-stage{position:absolute;left:0;right:0;top:0;height:26%}
+  .sx-copy{position:absolute;left:0;right:0;bottom:0;height:74%;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
   .sx-cp{justify-content:flex-start;padding-top:6px}
   .sx-hero h1{font-size:clamp(1.7rem,7.4vw,2.4rem);margin-bottom:12px}
   .sx-hero .lead{font-size:.95rem;margin-bottom:16px;line-height:1.5}
-  .sx-hero .trust,.sx-hint{display:none}
-  .sx-hero .badge{margin-bottom:12px;font-size:.74rem;padding:5px 12px}
-  .sx-hero .cta-row{margin-bottom:0}
+  .sx-hint,.sx-hero .badge,.sx-hero .trust span+span{display:none}
+  .sx-hero .trust{margin-top:12px}
+  .sx-hero .cta-row{margin-bottom:0;gap:10px}
   .sx-hero .btn{padding:11px 18px;font-size:.9rem}
   .sx-step h2,.sx-fin h2{font-size:clamp(1.7rem,7vw,2.2rem);margin:6px 0 10px}
   .sx-step p,.sx-fin p{font-size:1rem;line-height:1.5}
@@ -346,8 +347,6 @@ html:not(.js) .sx-rail,.rm .sx-rail,html:not(.js) .sx-hint,.rm .sx-hint{display:
 .pc-band-in{display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px 30px}
 .pc-band-in h3{font-size:1.25rem;margin:2px 0 6px}
 .pc-band-in p{color:var(--muted);max-width:620px}
-.app-band .pc-band-in{background:linear-gradient(135deg,rgba(167,139,250,.14),rgba(56,189,248,.1));border-color:rgba(167,139,250,.45);box-shadow:0 20px 50px -30px rgba(167,139,250,.6)}
-.app-band .pc-band-in p b{color:#e9d5ff}
 /* chi sono */
 .chi{margin-top:34px;display:flex;gap:24px;align-items:center;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px 30px}
 .chi h3{font-size:1.4rem;margin:2px 0 8px}
@@ -379,7 +378,7 @@ html:not(.js) .sx-rail,.rm .sx-rail,html:not(.js) .sx-hint,.rm .sx-hint{display:
   "address": { "@type": "PostalAddress", "addressLocality": "Torino", "addressCountry": "IT" },
   "url": "https://www.cybershield1.store/",
   "image": "https://www.cybershield1.store/assets/img/share.jpg",
-  "email": "infocybershield5@gmail.com",
+  "email": "riccardo@cybershield1.store",
   "telephone": "+39 379 287 0887",
   "areaServed": { "@type": "City", "name": "Torino" },
   "priceRange": "€€",
@@ -401,7 +400,7 @@ html:not(.js) .sx-rail,.rm .sx-rail,html:not(.js) .sx-hint,.rm .sx-hint{display:
 .cs-lang-btn{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.03);border:1px solid rgba(148,163,184,.25);color:#cbd5e1;border-radius:10px;padding:7px 10px;font:600 .82rem/1 inherit;letter-spacing:.04em;cursor:pointer;transition:.2s}
 .cs-lang-btn:hover,.cs-lang.open .cs-lang-btn{border-color:#38bdf8;color:#f1f5f9}
 .cs-lang-btn .chev{transition:transform .2s}.cs-lang.open .chev{transform:rotate(180deg)}
-.cs-lang-menu{position:absolute;right:0;top:calc(100% + 8px);min-width:170px;margin:0;padding:6px;list-style:none;background:#0d1524;border:1px solid rgba(148,163,184,.22);border-radius:12px;box-shadow:0 18px 40px -12px rgba(0,0,0,.7);opacity:0;visibility:hidden;transform:translateY(-4px);transition:.18s;display:block!important}
+.cs-lang-menu{position:absolute;left:auto!important;right:0;top:calc(100% + 8px);min-width:170px;margin:0;padding:6px;list-style:none;background:#0d1524;border:1px solid rgba(148,163,184,.22);border-radius:12px;box-shadow:0 18px 40px -12px rgba(0,0,0,.7);opacity:0;visibility:hidden;transform:translateY(-4px);transition:.18s;display:block!important}
 .cs-lang.open .cs-lang-menu{opacity:1;visibility:visible;transform:none}
 .cs-lang-menu li{margin:0}
 .cs-lang-menu a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 12px;border-radius:8px;color:#cbd5e1!important;text-decoration:none;font-size:.9rem;font-weight:500}
@@ -411,10 +410,8 @@ html:not(.js) .sx-rail,.rm .sx-rail,html:not(.js) .sx-hint,.rm .sx-hint{display:
 nav{display:flex;align-items:center;gap:18px}
 .cs-right{display:flex;align-items:center;gap:16px}
 .logo{flex-shrink:0;margin-right:24px}nav a,nav .btn-sm{white-space:nowrap}
-@media(max-width:1279px){nav .cs-lang{order:-1}}
-@media(min-width:861px) and (max-width:1279px){.burger{display:block!important}nav ul{display:none!important;position:absolute;top:68px;left:0;right:0;background:var(--bg2);border-bottom:1px solid var(--line);flex-direction:column;padding:20px;gap:18px!important;align-items:flex-start}nav ul.open{display:flex!important}}
-@media(min-width:1280px){nav ul{gap:18px!important}nav a{font-size:.88rem!important}nav .btn-sm{padding:8px 14px!important}nav{gap:14px}}
-@media(max-width:420px){.cs-right .back{display:none}}
+@media(max-width:860px){nav .cs-lang{order:-1}}
+@media(max-width:420px){.cs-right .back{display:none}.logo{margin-right:8px}nav{gap:8px}}
 </style><link href="https://www.cybershield1.store/" hreflang="it" rel="alternate"/><link href="https://www.cybershield1.store/en/" hreflang="en" rel="alternate"/><link href="https://www.cybershield1.store/fr/" hreflang="fr" rel="alternate"/><link href="https://www.cybershield1.store/es/" hreflang="es" rel="alternate"/><link href="https://www.cybershield1.store/de/" hreflang="de" rel="alternate"/><link href="https://www.cybershield1.store/" hreflang="x-default" rel="alternate"/><script class="cs-ld" type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://www.cybershield1.store/#website", "name": "CyberShield", "url": "https://www.cybershield1.store/", "publisher": {"@id": "https://www.cybershield1.store/#business"}}]}</script></head>
 <body>
 <script>document.documentElement.classList.add('js');if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('rm');</script>
@@ -427,15 +424,10 @@ nav{display:flex;align-items:center;gap:18px}
 <nav>
 <button aria-label="Menu" class="burger" id="burger">☰</button>
 <ul id="menu">
-<li><a href="#problema">Pourquoi</a></li>
-<li><a href="#come">Comment ça marche</a></li>
 <li><a href="#esempi">Exemples</a></li>
-<li><a href="servizi/">Assistance PC</a></li>
 <li><a href="#prezzi">Tarifs</a></li>
 <li><a href="crea-il-tuo-sito.html">Créez votre site</a></li>
-<li><a href="app-per-attivita.html">App</a></li>
 <li><a href="#faq">FAQ</a></li>
-<li><a class="btn btn-primary btn-sm" href="https://wa.me/393792870887?text=Bonjour%20Riccardo%2C%20je%20voudrais%20l%27analyse%20gratuite%20pour%20mon%20commerce." rel="noopener" target="_blank">Analyse gratuite</a></li>
 </ul>
 <div class="cs-lang" data-cs-lang="" data-noi18n=""><button aria-expanded="false" aria-haspopup="true" aria-label="Lingua / Language" class="cs-lang-btn" type="button"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" viewbox="0 0 24 24" width="16"><circle cx="12" cy="12" r="9.2"></circle><path d="M2.8 12h18.4M12 2.8c2.6 2.6 3.9 5.6 3.9 9.2s-1.3 6.6-3.9 9.2c-2.6-2.6-3.9-5.6-3.9-9.2S9.4 5.4 12 2.8z"></path></svg><span>FR</span><span class="chev"><svg aria-hidden="true" fill="none" height="10" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" viewbox="0 0 12 12" width="10"><path d="m3 4.5 3 3 3-3"></path></svg></span></button><ul class="cs-lang-menu" role="menu"><li><a href="../" hreflang="it" lang="it" role="menuitem">Italiano<small>IT</small></a></li><li><a href="../en/" hreflang="en" lang="en" role="menuitem">English<small>EN</small></a></li><li><a aria-current="true" href="../fr/" hreflang="fr" lang="fr" role="menuitem">Français<small>FR</small></a></li><li><a href="../es/" hreflang="es" lang="es" role="menuitem">Español<small>ES</small></a></li><li><a href="../de/" hreflang="de" lang="de" role="menuitem">Deutsch<small>DE</small></a></li></ul></div></nav>
 </div>
@@ -450,10 +442,10 @@ nav{display:flex;align-items:center;gap:18px}
 <h1>Des sites web pour les commerces de Turin, <span class="grad">prêts en quelques jours.</span></h1>
 <p class="lead">Un site sur mesure, rapide sur smartphone, dès <strong>390 €</strong>. Nous le créons, le protégeons et le tenons à jour : vous, vous pensez à vos clients.</p>
 <div class="cta-row">
-<a class="btn btn-primary" href="https://wa.me/393792870887?text=Bonjour%20Riccardo%2C%20je%20voudrais%20l%27analyse%20gratuite%20pour%20mon%20commerce." rel="noopener" target="_blank">💬 Demandez l'analyse gratuite</a> <a class="btn btn-ghost" href="#prezzi">Voir les prix</a>
+<a class="btn btn-primary" href="https://wa.me/393792870887?text=Bonjour%20Riccardo%2C%20je%20voudrais%20un%20devis%20gratuit%20pour%20mon%20activit%C3%A9." rel="noopener" target="_blank">💬 Devis gratuit sur WhatsApp</a> <a class="btn btn-ghost" href="crea-il-tuo-sito.html">🧩 Calculez le prix en 2 minutes</a>
 </div>
 <div class="trust">
-<span>Dès 390 €, prix fixe</span> <span>En ligne en quelques jours</span> <span>D'abord vous voyez, ensuite vous décidez</span>
+<span>Même si vous n'avez pas encore de site</span> <span>Dès 390 €, prix fixe</span> <span>En ligne en quelques jours</span>
 </div>
 <div class="sx-hint" id="sxHint"><span></span>Faites défiler pour voir ce qui est inclus</div>
 </div>
@@ -482,7 +474,7 @@ nav{display:flex;align-items:center;gap:18px}
 <h2>Un interlocuteur unique pour votre site.</h2>
 <p>Site, sécurité et visibilité locale au même endroit.</p>
 <div class="cta-row">
-<a class="btn btn-primary" href="https://wa.me/393792870887?text=Bonjour%20Riccardo%2C%20je%20voudrais%20l%27analyse%20gratuite%20pour%20mon%20commerce." rel="noopener" target="_blank">💬 Demandez l'analyse gratuite</a> <a class="btn btn-ghost" href="#prezzi">Voir les prix</a>
+<a class="btn btn-ghost" href="#prezzi">Voir les prix</a>
 </div>
 </div>
 <div aria-hidden="true" class="sx-rail"><i class="sx-dot"></i><i class="sx-dot"></i><i class="sx-dot"></i><i class="sx-dot"></i></div>
@@ -515,48 +507,6 @@ nav{display:flex;align-items:center;gap:18px}
 </div>
 </div>
 </section>
-<!-- COSA FACCIAMO -->
-<section id="servizi">
-<div class="wrap center">
-<span class="eyebrow">Ce que nous faisons</span>
-<h2>Tout le nécessaire, au même endroit</h2>
-<p class="lead">Un interlocuteur unique pour le site, la sécurité et la visibilité locale.</p>
-<div class="grid3" style="text-align:left">
-<div class="card rv"><div class="ico">⚡</div><h3>Site rapide et responsive</h3><p>Des pages légères, pensées pour le smartphone, avec des boutons pour vous appeler, vous écrire sur WhatsApp et obtenir l'itinéraire.</p></div>
-<div class="card rv"><div class="ico">🛡️</div><h3>Sécurité et sauvegarde</h3><p>HTTPS, en-têtes de sécurité, mises à jour et sauvegardes régulières. Si quelque chose casse, nous le restaurons.</p></div>
-<div class="card rv"><div class="ico">📡</div><h3>Surveillance en ligne automatique</h3><p>Un système vérifie toutes les quelques minutes que le site répond. S'il tombe, nous vous prévenons et intervenons.</p></div>
-<div class="card rv"><div class="ico">📍</div><h3>Fiche Google Business Profile</h3><p>Une fiche optimisée avec photos, horaires et description pour mieux apparaître sur Google Maps dans votre quartier.</p></div>
-<div class="card rv"><div class="ico">🔎</div><h3>Audit de votre site actuel</h3><p>Vous avez déjà un site ? Nous l'analysons et vous montrons simplement ce qui ne va pas et comment le corriger.</p></div>
-<div class="card rv"><div class="ico">🛒</div><h3>Vente en ligne</h3><p>Une petite boutique en ligne avec paiements sécurisés pour produits du terroir, vins ou services à réserver.</p></div>
-</div>
-</div>
-</section>
-<!-- NOVITÀ: APP PER ATTIVITÀ (pagina app-per-attivita.html) -->
-<section class="pc-band app-band" id="app">
-<div class="wrap">
-<div class="pc-band-in rv">
-<div>
-<span class="eyebrow" style="margin:0 0 6px">Nouveau · offre jusqu'au 31 janvier</span>
-<h3>Votre site devient aussi une app</h3>
-<p>Réservations, menu et commandes, carte de fidélité et notifications : vos clients l'installent depuis votre site en un geste, sans store. <b>Site + App à 690 €</b> au lieu de 880 €.</p>
-</div>
-<a class="btn btn-primary" href="app-per-attivita.html">📱 Découvrir l'app →</a>
-</div>
-</div>
-</section>
-<!-- ASSISTENZA PC: ha una pagina a parte (servizi/index.html); in home resta solo il rimando -->
-<section class="pc-band" id="interventi">
-<div class="wrap">
-<div class="pc-band-in rv">
-<div>
-<span class="eyebrow" style="margin:0 0 6px">Aussi l'assistance PC</span>
-<h3>Un virus, un PC lent, le Wi-Fi ou un compte piraté ?</h3>
-<p>Nous intervenons aussi sur les ordinateurs et appareils, souvent à distance, avec un prix fixe annoncé à l'avance.</p>
-</div>
-<a class="btn btn-ghost" href="servizi/">Voir les services PC →</a>
-</div>
-</div>
-</section>
 <!-- COME FUNZIONA -->
 <section class="problem" id="come">
 <div class="wrap center">
@@ -564,7 +514,7 @@ nav{display:flex;align-items:center;gap:18px}
 <h2>Du premier appel au site en ligne en quelques jours</h2>
 <div class="steps" style="text-align:left">
 <div class="step rv"><h3>Vous nous écrivez</h3><p>Un message WhatsApp ou un e-mail. Pas de long formulaire, aucun engagement.</p></div>
-<div class="step rv"><h3>Analyse gratuite</h3><p>Nous regardons votre site (ou votre fiche Google) et vous disons quoi améliorer.</p></div>
+<div class="step rv"><h3>Nous cernons vos besoins</h3><p>Nous regardons votre site ou, si vous n'en avez pas, votre fiche Google et vos réseaux sociaux.</p></div>
 <div class="step rv"><h3>Devis clair</h3><p>Une proposition écrite à prix fixe. Si elle ne vous convainc pas, on reste amis.</p></div>
 <div class="step rv"><h3>En ligne et entretenu</h3><p>Nous publions le site et nous occupons de tout le reste, mois après mois.</p></div>
 </div>
@@ -612,6 +562,7 @@ nav{display:flex;align-items:center;gap:18px}
 <span class="lab l">PRIMA</span><span class="lab r">DOPO</span>
 <input aria-label="Comparer avant et après" max="100" min="0" type="range" value="50"/>
 </div>
+<div class="mini-tag val-tag">Valeurs données à titre d'exemple</div>
 <div class="stats">
 <div><small>Chargement sur mobile</small><b><s>6,2 s</s> → <span class="ok">1,1 s</span></b></div>
 <div><small>Connexion sécurisée</small><b><s>Non</s> → <span class="ok">Oui (HTTPS)</span></b></div>
@@ -651,6 +602,7 @@ nav{display:flex;align-items:center;gap:18px}
 <span class="lab l">PRIMA</span><span class="lab r">DOPO</span>
 <input aria-label="Comparer avant et après" max="100" min="0" type="range" value="50"/>
 </div>
+<div class="mini-tag val-tag">Valeurs données à titre d'exemple</div>
 <div class="stats">
 <div><small>Chargement sur mobile</small><b><s>5,4 s</s> → <span class="ok">1,0 s</span></b></div>
 <div><small>Réservation</small><b><s>Téléphone seulement</s> → <span class="ok">WhatsApp</span></b></div>
@@ -658,19 +610,19 @@ nav{display:flex;align-items:center;gap:18px}
 <div><small>Pages cassées</small><b><s>2 (erreur 404)</s> → <span class="ok">0</span></b></div>
 </div>
 </div>
-<p class="fine"><strong>Note honnête :</strong> ce sont des exemples de démonstration, avec des commerces et des chiffres fictifs, pour illustrer le type d'intervention. Ce ne sont pas de vrais clients. Nous publierons ici nos premiers cas réels, avec l'accord des clients.</p>
+<p class="fine"><strong>Note honnête :</strong> ce sont des exemples de démonstration, avec des commerces et des chiffres fictifs, pour illustrer le type d'intervention. Ce ne sont pas de vrais clients.</p>
 </div>
 </section>
 <!-- FIDUCIA E CLIENTI -->
 <section class="problem" id="clienti">
 <div class="wrap center">
 <span class="eyebrow">Pourquoi nous faire confiance</span>
-<h2>Nous sommes nouveaux, alors nous vous donnons des garanties concrètes</h2>
-<p class="lead">Pas besoin de nous croire sur parole : chaque point ci-dessous figure par écrit dans le devis.</p>
+<h2>Des garanties concrètes, pas des promesses</h2>
+<p class="lead">Nous sommes une jeune entreprise : c'est pourquoi chaque point ci-dessous figure par écrit dans le devis.</p>
 <div class="grid3" style="text-align:left;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
 <div class="card rv"><div class="ico">💶</div><h3>Prix fixe, écrit à l'avance</h3><p>Vous recevez un devis écrit : ce que vous lisez est ce que vous payez. Aucun coût surprise.</p></div>
 <div class="card rv"><div class="ico">🔓</div><h3>Le site vous appartient</h3><p>Les fichiers et le nom de domaine restent à votre nom. Si vous voulez partir, nous vous aidons pour le transfert.</p></div>
-<div class="card rv"><div class="ico">🔎</div><h3>D'abord vous voyez, ensuite vous décidez</h3><p>L'analyse et le rapport initial sont gratuits et sans engagement.</p></div>
+<div class="card rv"><div class="ico">🔎</div><h3>D'abord vous voyez, ensuite vous décidez</h3><p>La première maquette et le devis sont gratuits et sans engagement.</p></div>
 <div class="card rv"><div class="ico">💬</div><h3>Vous parlez à ceux qui travaillent</h3><p>Nous répondons sur WhatsApp, généralement dans la journée. Pas de centre d'appels, pas de tickets.</p></div>
 </div>
 <!-- Recensioni: compaiono solo se aggiungi recensioni VERE nell'elenco RECENSIONI (vedi script in fondo). -->
@@ -682,12 +634,6 @@ nav{display:flex;align-items:center;gap:18px}
 <h3>Enchanté, je suis Riccardo</h3>
 <p>CyberShield est une petite structure de Turin, pas une agence avec un centre d'appels. C'est moi qui vous réponds sur WhatsApp, et pour votre site vous avez un seul interlocuteur, de la première maquette aux mises à jour : quelqu'un qui connaît votre activité.</p>
 </div>
-</div>
-<div class="first rv" id="primi">
-<span class="eyebrow" style="margin:0">Nous démarrons</span>
-<h3 style="font-size:1.6rem">Nous cherchons nos premiers clients à Turin</h3>
-<p>Nous sommes une jeune entreprise et n'avons pas encore d'avis à vous montrer : nous préférons vous le dire plutôt que d'en inventer. Pour nos premiers projets, nous réservons des conditions spéciales, en échange de l'autorisation de présenter le résultat comme étude de cas. Écrivez-nous pour les détails.</p>
-<a class="btn btn-primary" href="https://wa.me/393792870887?text=Bonjour%2C%20je%20voudrais%20des%20infos%20sur%20les%20conditions%20pour%20les%20premiers%20clients.">💬 Je veux les conditions premiers clients</a>
 </div>
 </div>
 </section>
@@ -702,7 +648,8 @@ nav{display:flex;align-items:center;gap:18px}
 <h3>Site Start</h3>
 <div class="for">Pour ceux qui veulent juste un site professionnel et le gérer ensuite eux-mêmes.</div>
 <div class="amount">390 € <small>paiement unique</small></div>
-<div class="setup">Un seul paiement, le site est à vous.</div>
+<div class="iva">Prix final, sans TVA à ajouter</div>
+<div class="setup">Domaine et hébergement inclus la première année, puis 79 € par an.</div>
 <ul>
 <li>Site one-page sur mesure</li>
 <li>Optimisé pour smartphone</li>
@@ -717,9 +664,10 @@ nav{display:flex;align-items:center;gap:18px}
 <h3>Site + Protection</h3>
 <div class="for">Le site complet, géré et protégé par nous. Zéro souci.</div>
 <div class="amount">39 € <small>/ mois</small></div>
-<div class="setup">+ 190 € de mise en route (création du site)</div>
+<div class="iva">Prix final, sans TVA à ajouter</div>
+<div class="setup">+ 190 € de mise en route. Total première année : 658 €, puis 468 € par an.</div>
 <ul>
-<li>Site sur mesure inclus</li>
+<li>Site d'une page sur mesure (jusqu'à 5 pages : mise en route 390 €)</li>
 <li>Hébergement, domaine et HTTPS inclus</li>
 <li>Sauvegardes régulières et restauration</li>
 <li>Surveillance en ligne automatique</li>
@@ -733,6 +681,7 @@ nav{display:flex;align-items:center;gap:18px}
 <h3>Sécurité seule</h3>
 <div class="for">Vous avez déjà un site et voulez le garder sûr et fonctionnel.</div>
 <div class="amount">29 € <small>/ mois</small></div>
+<div class="iva">Prix final, sans TVA à ajouter</div>
 <div class="setup">Audit initial gratuit</div>
 <ul>
 <li>Surveillance en ligne automatique</li>
@@ -745,15 +694,14 @@ nav{display:flex;align-items:center;gap:18px}
 </div>
 </div>
 <div class="cfg-cta rv"><div><b>Vous voulez savoir combien coûtera votre site ?</b><span>Répondez à 10 questions et regardez la maquette prendre forme, avec le prix exact.</span></div><a class="btn btn-primary" href="crea-il-tuo-sito.html">🧩 Créez votre site</a></div>
-<div class="cfg-cta rv"><div><b>Nouveau : Site + App à 690 € au lieu de 880 €</b><span>Réservations, commandes, carte de fidélité et notifications dans une app qui s'installe depuis le site. Offre valable jusqu'au 31 janvier 2027.</span></div><a class="btn btn-primary" href="app-per-attivita.html">📱 Voir l'offre</a></div>
-<p class="note">Prix indicatifs pour sites vitrines. Pour l'e-commerce et les réservations, calculez le prix avec le configurateur ; pour des besoins particuliers, nous préparons un devis dédié. Prix + TVA le cas échéant.</p>
+<p class="note">Prix fixes pour les sites d'une page. Pour plus de pages, des réservations ou une boutique en ligne, calculez le prix avec le configurateur ; pour des besoins particuliers, nous préparons un devis dédié.</p>
 <div class="cond rv" id="condizioni" style="text-align:left">
 <h3>Conditions en bref</h3>
 <ul>
 <li><b>Vous payez après le devis.</b> On en parle d'abord, puis vous recevez un devis écrit et vous ne payez que s'il vous convient.</li>
 <li><b>Résiliation.</b> Les formules mensuelles n'ont pas de durée minimale : vous résiliez quand vous voulez, avec un préavis de 30 jours.</li>
 <li><b>Nom de domaine.</b> Il est à votre nom, même quand il est inclus dans la formule mensuelle. Si vous voulez partir, nous vous remettons les fichiers et vous aidons pour le transfert.</li>
-<li><b>Site Start.</b> Après la livraison, les mises à jour, les sauvegardes et la surveillance en ligne ne sont pas incluses : vous pouvez les ajouter avec la formule Sécurité seule.</li>
+<li><b>Site Start.</b> Le domaine et l'hébergement sont inclus la première année ; à partir de la deuxième, le renouvellement coûte 79 € par an, ou vous déplacez le site où vous voulez. Les mises à jour, les sauvegardes et la surveillance en ligne ne sont pas incluses : vous pouvez les ajouter avec la formule Sécurité seule.</li>
 <li><b>Non inclus dans les prix.</b> E-commerce et fonctions particulières : devis à part. Réservations, commandes et carte de fidélité font partie de l'<a href="app-per-attivita.html">offre Site + App</a>.</li>
 </ul>
 </div>
@@ -790,6 +738,32 @@ nav{display:flex;align-items:center;gap:18px}
 </div>
 </div>
 </section>
+<!-- NOVITÀ: APP PER ATTIVITÀ (pagina app-per-attivita.html) -->
+<section class="pc-band" id="app">
+<div class="wrap">
+<div class="pc-band-in rv">
+<div>
+<span class="eyebrow" style="margin:0 0 6px">Nouveau · offre jusqu'au 31 janvier</span>
+<h3>Votre site devient aussi une app</h3>
+<p>Réservations, menu et commandes, carte de fidélité et notifications : vos clients l'installent depuis votre site en un geste, sans store. <b>Site Start + App à 690 €</b> au lieu de 880 €.</p>
+</div>
+<a class="btn btn-ghost" href="app-per-attivita.html">📱 Découvrir l'app →</a>
+</div>
+</div>
+</section>
+<!-- ASSISTENZA PC: ha una pagina a parte (servizi/index.html); in home resta solo il rimando -->
+<section class="pc-band" id="interventi" style="padding-bottom:60px">
+<div class="wrap">
+<div class="pc-band-in rv">
+<div>
+<span class="eyebrow" style="margin:0 0 6px">Aussi l'assistance PC</span>
+<h3>Un virus, un PC lent, le Wi-Fi ou un compte piraté ?</h3>
+<p>Nous intervenons aussi sur les ordinateurs et appareils, souvent à distance, avec un prix fixe annoncé à l'avance.</p>
+</div>
+<a class="btn btn-ghost" href="servizi/">Voir les services PC →</a>
+</div>
+</div>
+</section>
 <!-- FAQ -->
 <section class="problem" id="faq">
 <div class="wrap">
@@ -814,9 +788,9 @@ nav{display:flex;align-items:center;gap:18px}
 <div class="wrap">
 <span class="eyebrow">Parlons-en</span>
 <h2>Prêt à faire travailler votre site pour vous ?</h2>
-<p class="lead" style="margin:0 auto">Écrivez-nous sur WhatsApp : nous répondons en général dans la journée. Si vous avez déjà un site, nous vous disons quoi améliorer ; sinon, nous vous préparons une maquette gratuite.</p>
+<p class="lead" style="margin:0 auto">Si vous avez déjà un site, nous vous disons quoi améliorer ; sinon, nous vous préparons une maquette gratuite.</p>
 <div class="cta-row">
-<a class="btn btn-primary" href="https://wa.me/393792870887?text=Bonjour%2C%20je%20voudrais%20un%20audit%20gratuit%20de%20mon%20site." id="waMain">💬 WhatsApp +39 379 287 0887</a> <a class="btn btn-ghost" href="mailto:infocybershield5@gmail.com?subject=Demande%20d%27audit%20gratuit">✉️ infocybershield5@gmail.com</a>
+<a class="btn btn-primary" href="https://wa.me/393792870887?text=Bonjour%20Riccardo%2C%20je%20voudrais%20un%20devis%20gratuit%20pour%20mon%20activit%C3%A9." id="waMain">💬 WhatsApp +39 379 287 0887</a> <a class="btn btn-ghost" href="mailto:riccardo@cybershield1.store?subject=Demande%20de%20devis">✉️ riccardo@cybershield1.store</a>
 </div>
 </div>
 </section>
@@ -824,7 +798,7 @@ nav{display:flex;align-items:center;gap:18px}
 <footer>
 <div class="wrap foot">
 <div><strong style="color:var(--text)">CyberShield</strong> par Riccardo Apicella · Turin — sites web et sécurité pour les commerces locaux</div>
-<div><a href="https://wa.me/393792870887">WhatsApp 379 287 0887</a> · <a href="mailto:infocybershield5@gmail.com">E-mail</a> · <a href="privacy.html">Confidentialité</a></div>
+<div><a href="https://wa.me/393792870887">WhatsApp +39 379 287 0887</a> · <a href="mailto:riccardo@cybershield1.store">riccardo@cybershield1.store</a> · <a href="app-per-attivita.html">App</a> · <a href="servizi/">Assistance PC</a> · <a href="privacy.html">Confidentialité</a></div>
 <div class="socials"><a aria-label="Instagram de CyberShield" class="soc" href="https://www.instagram.com/cybershiled1/" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24" width="20"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1" stroke="none"></circle></svg></a><a aria-label="Facebook de CyberShield" class="soc" href="https://www.facebook.com/profile.php?id=61592683836720" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" fill="currentColor" height="20" viewbox="0 0 24 24" width="20"><path d="M14 8V6.5c0-.7.3-1 1-1h2V2h-3c-3 0-4.5 1.8-4.5 4.4V8H7v3.5h2.5V22H14V11.5h2.8L17.2 8z"></path></svg></a><a aria-label="TikTok de CyberShield" class="soc" href="https://www.tiktok.com/@cybershield_5" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" fill="currentColor" height="20" viewbox="0 0 24 24" width="20"><path d="M16.6 2h-3.2v13.2a2.8 2.8 0 1 1-2.8-2.8c.3 0 .5 0 .8.1V9.2a6 6 0 1 0 5.2 5.9V8.6a7 7 0 0 0 4 1.3V6.7a4 4 0 0 1-4-4.7z"></path></svg></a></div>
 <div>© 2026 CyberShield. Tous droits réservés. <span style="opacity:.7">Photos des exemples : Wikimedia Commons (D. Pugliesi, CC BY-SA 4.0 ; Wilfredor, CC0).</span></div>
 </div>
@@ -878,7 +852,7 @@ document.querySelectorAll('.cmp').forEach(c=>{
 });
 
 // RECENSIONI: aggiungi qui SOLO recensioni vere, scritte da clienti reali e con il loro consenso.
-// Finché l'elenco è vuoto, la sezione resta nascosta e compare il messaggio "Cerchiamo i primi clienti".
+// Finché l'elenco è vuoto, la sezione resta nascosta.
 // Formato: {nome:"Mario R.", attivita:"Nome attività", testo:"Testo della recensione", stelle:5, data:"novembre 2026"}
 const RECENSIONI=[];
 (function(){
@@ -895,7 +869,6 @@ const RECENSIONI=[];
     d.append(st,p,b,s);box.append(d);
   });
   box.hidden=false;
-  const primi=document.getElementById('primi');if(primi)primi.style.display='none';
 })();
 
 // POPUP dei prezzi: si parla prima su WhatsApp (niente pagamento prima del preventivo)
@@ -929,7 +902,9 @@ const RECENSIONI=[];
 // barra di avanzamento + riflesso sulle card
 (function(){
   const bar=document.getElementById('sxProg');let tk=false;
-  const upd=()=>{tk=false;const h=document.documentElement.scrollHeight-innerHeight;if(bar)bar.style.width=(h>0?100*scrollY/h:0)+'%'};
+  const wa=document.querySelector('.wa');
+  // pulsante flottante: compare solo dopo la prima schermata, dove c'è già lo stesso invito
+  const upd=()=>{tk=false;if(wa)wa.classList.toggle('off',scrollY<innerHeight*.6);const h=document.documentElement.scrollHeight-innerHeight;if(bar)bar.style.width=(h>0?100*scrollY/h:0)+'%'};
   addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(upd)}},{passive:true});upd();
   document.querySelectorAll('.card').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}));
 })();
