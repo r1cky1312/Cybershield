@@ -98,7 +98,7 @@ def collect(soup):
     return out
 
 def load(p):
-    return BeautifulSoup(open(os.path.join(ROOT, p), encoding="utf8").read(), "html.parser")
+    return BeautifulSoup(MARK.sub("", open(os.path.join(ROOT, p), encoding="utf8").read()), "html.parser")
 
 def load_tr(code):
     """i18n/<lingua>.tsv : codice<TAB>traduzione"""
@@ -134,7 +134,7 @@ CSS = """<style id="cs-lang-css">
 .cs-lang-btn{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.03);border:1px solid rgba(148,163,184,.25);color:#cbd5e1;border-radius:10px;padding:7px 10px;font:600 .82rem/1 inherit;letter-spacing:.04em;cursor:pointer;transition:.2s}
 .cs-lang-btn:hover,.cs-lang.open .cs-lang-btn{border-color:#38bdf8;color:#f1f5f9}
 .cs-lang-btn .chev{transition:transform .2s}.cs-lang.open .chev{transform:rotate(180deg)}
-.cs-lang-menu{position:absolute;right:0;top:calc(100% + 8px);min-width:170px;margin:0;padding:6px;list-style:none;background:#0d1524;border:1px solid rgba(148,163,184,.22);border-radius:12px;box-shadow:0 18px 40px -12px rgba(0,0,0,.7);opacity:0;visibility:hidden;transform:translateY(-4px);transition:.18s;display:block!important}
+.cs-lang-menu{position:absolute;left:auto!important;right:0;top:calc(100% + 8px);min-width:170px;margin:0;padding:6px;list-style:none;background:#0d1524;border:1px solid rgba(148,163,184,.22);border-radius:12px;box-shadow:0 18px 40px -12px rgba(0,0,0,.7);opacity:0;visibility:hidden;transform:translateY(-4px);transition:.18s;display:block!important}
 .cs-lang.open .cs-lang-menu{opacity:1;visibility:visible;transform:none}
 .cs-lang-menu li{margin:0}
 .cs-lang-menu a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 12px;border-radius:8px;color:#cbd5e1!important;text-decoration:none;font-size:.9rem;font-weight:500}
@@ -144,10 +144,8 @@ CSS = """<style id="cs-lang-css">
 nav{display:flex;align-items:center;gap:18px}
 .cs-right{display:flex;align-items:center;gap:16px}
 .logo{flex-shrink:0;margin-right:24px}nav a,nav .btn-sm{white-space:nowrap}
-@media(max-width:1279px){nav .cs-lang{order:-1}}
-@media(min-width:861px) and (max-width:1279px){.burger{display:block!important}nav ul{display:none!important;position:absolute;top:68px;left:0;right:0;background:var(--bg2);border-bottom:1px solid var(--line);flex-direction:column;padding:20px;gap:18px!important;align-items:flex-start}nav ul.open{display:flex!important}}
-@media(min-width:1280px){nav ul{gap:18px!important}nav a{font-size:.88rem!important}nav .btn-sm{padding:8px 14px!important}nav{gap:14px}}
-@media(max-width:420px){.cs-right .back{display:none}}
+@media(max-width:860px){nav .cs-lang{order:-1}}
+@media(max-width:420px){.cs-right .back{display:none}.logo{margin-right:8px}nav{gap:8px}}
 </style>"""
 JSCODE = """<script id="cs-lang-js">(function(){document.querySelectorAll('[data-cs-lang]').forEach(function(w){var b=w.querySelector('button');
 function set(o){w.classList.toggle('open',o);b.setAttribute('aria-expanded',o)}
@@ -270,13 +268,13 @@ def inject_text(src, page):
     """Pagina italiana: inserimento chirurgico tra marcatori, il resto del file resta identico."""
     src = MARK.sub("", src)
     ld = dati_strutturati(BeautifulSoup(src, "html.parser"), page, "it")
-    sw = switcher(page, "it")
+    sw = ""  # selettore lingua nascosto nelle pagine italiane (resta in /en/ /fr/ /es/ /de/)
     if re.search(r"<header>.*?</nav>", src, re.S):
         src = re.sub(r"(<header>.*?)(</nav>)", lambda m: m.group(1) + wrap_m(sw) + m.group(2), src, count=1, flags=re.S)
     else:
         src = re.sub(r'(<a class="back"[^>]*>.*?</a>)', lambda m: wrap_m('<div class="cs-right">') + m.group(1) + wrap_m(sw + "</div>"), src, count=1, flags=re.S)
     src = src.replace("</head>", wrap_m(CSS + head_tags(page, "it") + ld) + "</head>", 1)
-    src = src.replace("</body>", wrap_m(JSCODE) + "</body>", 1)
+    src = src.replace("</body>", "</body>", 1)
     return re.sub(r'"availableLanguage":\s*("[^"]*"|\[[^\]]*\])',
                   '"availableLanguage": ["Italian", "English", "French", "Spanish", "German"]', src)
 

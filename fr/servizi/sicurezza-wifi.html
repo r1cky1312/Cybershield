@@ -32,7 +32,7 @@
 .cs-lang-btn{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.03);border:1px solid rgba(148,163,184,.25);color:#cbd5e1;border-radius:10px;padding:7px 10px;font:600 .82rem/1 inherit;letter-spacing:.04em;cursor:pointer;transition:.2s}
 .cs-lang-btn:hover,.cs-lang.open .cs-lang-btn{border-color:#38bdf8;color:#f1f5f9}
 .cs-lang-btn .chev{transition:transform .2s}.cs-lang.open .chev{transform:rotate(180deg)}
-.cs-lang-menu{position:absolute;right:0;top:calc(100% + 8px);min-width:170px;margin:0;padding:6px;list-style:none;background:#0d1524;border:1px solid rgba(148,163,184,.22);border-radius:12px;box-shadow:0 18px 40px -12px rgba(0,0,0,.7);opacity:0;visibility:hidden;transform:translateY(-4px);transition:.18s;display:block!important}
+.cs-lang-menu{position:absolute;left:auto!important;right:0;top:calc(100% + 8px);min-width:170px;margin:0;padding:6px;list-style:none;background:#0d1524;border:1px solid rgba(148,163,184,.22);border-radius:12px;box-shadow:0 18px 40px -12px rgba(0,0,0,.7);opacity:0;visibility:hidden;transform:translateY(-4px);transition:.18s;display:block!important}
 .cs-lang.open .cs-lang-menu{opacity:1;visibility:visible;transform:none}
 .cs-lang-menu li{margin:0}
 .cs-lang-menu a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 12px;border-radius:8px;color:#cbd5e1!important;text-decoration:none;font-size:.9rem;font-weight:500}
@@ -42,10 +42,8 @@
 nav{display:flex;align-items:center;gap:18px}
 .cs-right{display:flex;align-items:center;gap:16px}
 .logo{flex-shrink:0;margin-right:24px}nav a,nav .btn-sm{white-space:nowrap}
-@media(max-width:1279px){nav .cs-lang{order:-1}}
-@media(min-width:861px) and (max-width:1279px){.burger{display:block!important}nav ul{display:none!important;position:absolute;top:68px;left:0;right:0;background:var(--bg2);border-bottom:1px solid var(--line);flex-direction:column;padding:20px;gap:18px!important;align-items:flex-start}nav ul.open{display:flex!important}}
-@media(min-width:1280px){nav ul{gap:18px!important}nav a{font-size:.88rem!important}nav .btn-sm{padding:8px 14px!important}nav{gap:14px}}
-@media(max-width:420px){.cs-right .back{display:none}}
+@media(max-width:860px){nav .cs-lang{order:-1}}
+@media(max-width:420px){.cs-right .back{display:none}.logo{margin-right:8px}nav{gap:8px}}
 </style><link href="https://www.cybershield1.store/servizi/sicurezza-wifi.html" hreflang="it" rel="alternate"/><link href="https://www.cybershield1.store/en/servizi/sicurezza-wifi.html" hreflang="en" rel="alternate"/><link href="https://www.cybershield1.store/fr/servizi/sicurezza-wifi.html" hreflang="fr" rel="alternate"/><link href="https://www.cybershield1.store/es/servizi/sicurezza-wifi.html" hreflang="es" rel="alternate"/><link href="https://www.cybershield1.store/de/servizi/sicurezza-wifi.html" hreflang="de" rel="alternate"/><link href="https://www.cybershield1.store/servizi/sicurezza-wifi.html" hreflang="x-default" rel="alternate"/><script class="cs-ld" type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CyberShield", "item": "https://www.cybershield1.store/fr/"}, {"@type": "ListItem", "position": 2, "name": "Assistance PC", "item": "https://www.cybershield1.store/fr/servizi/"}, {"@type": "ListItem", "position": 3, "name": "Sécurisation Wi-Fi et routeur", "item": "https://www.cybershield1.store/fr/servizi/sicurezza-wifi.html"}]}, {"@type": "Service", "name": "Sécurisation Wi-Fi et routeur", "url": "https://www.cybershield1.store/fr/servizi/sicurezza-wifi.html", "description": "Nous sécurisons le Wi-Fi et le routeur de votre entreprise : mots de passe, firmware, réseau invités séparé.", "provider": {"@type": "ProfessionalService", "@id": "https://www.cybershield1.store/#business", "name": "CyberShield", "url": "https://www.cybershield1.store/"}, "areaServed": {"@type": "City", "name": "Torino"}, "offers": {"@type": "Offer", "priceSpecification": {"@type": "PriceSpecification", "minPrice": 30, "priceCurrency": "EUR"}}}]}</script></head>
 <body>
 <header>
@@ -97,23 +95,25 @@ nav{display:flex;align-items:center;gap:18px}
 <h2>Un prix clair, avant de commencer</h2>
 <div class="svc-price">
 <div>
-<div class="amount">30 € <small>l'intervention</small></div>
+<div class="amount">dès 30 € <small>l'intervention</small></div>
 <div class="note">Intervention sur place si le routeur l'exige, sinon à distance quand c'est possible.</div>
 </div>
 <a class="btn btn-primary" href="https://wa.me/393792870887?text=Bonjour%2C%20je%20voudrais%20s%C3%A9curiser%20le%20Wi-Fi/routeur%20de%20mon%20entreprise." rel="noopener" target="_blank">💬 Demander ce service</a>
 </div>
 <div class="trust-strip">
-<div><span class="tick">✓</span> Prix annoncé à l'avance, aucune surprise sur la facture</div>
+<div><span class="tick">✓</span> Prix annoncé à l'avance, aucune surprise</div>
 <div><span class="tick">✓</span> Uniquement avec votre accord explicite</div>
-<div><span class="tick">✓</span> Intervention dans la journée ou sur rendez-vous</div>
+<div><span class="tick">✓</span> Sur rendez-vous, convenu avec vous sur WhatsApp</div>
+<div><span class="tick">✓</span> À distance, nous utilisons Assistance rapide, déjà incluse dans Windows</div>
 </div>
+<p class="fine crit">Le prix « dès » vaut pour un problème simple sur un seul appareil. S'il faut plus de travail ou s'il y a plus d'appareils, nous vous écrivons le prix fixe avant de commencer et vous décidez. Prix final, sans TVA à ajouter.</p>
 </div>
 </section>
 </main>
 <footer>
 <div class="foot-row">
 <span>© 2026 CyberShield par Riccardo Apicella — Turin</span>
-<div><a href="https://wa.me/393792870887">WhatsApp</a> · <a href="mailto:infocybershield5@gmail.com">E-mail</a> · <a href="../">Accueil</a></div>
+<div><a href="https://wa.me/393792870887">WhatsApp</a> · <a href="mailto:riccardo@cybershield1.store">E-mail</a> · <a href="../">Accueil</a> · <a href="../privacy.html">Confidentialité</a></div>
 </div>
 </footer>
 <script src="../../assets/servizi.js"></script>

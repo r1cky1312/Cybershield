@@ -101,6 +101,10 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--muted);font-s
 .swatch{display:flex;gap:5px}.swatch span{width:26px;height:26px;border-radius:8px}
 .nav-q{display:flex;justify-content:space-between;gap:12px;margin-top:24px}
 .nav-q .btn{min-width:120px}
+.skip{margin-left:auto;background:none;border:0;color:var(--muted);font:600 .92rem/1 inherit;padding:12px 10px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.skip:hover{color:var(--text)}
+.skip[hidden]{display:none}
+@media(max-width:420px){.nav-q{gap:6px}.nav-q .btn{min-width:0}}
 
 /* anteprima */
 .side{position:sticky;top:88px}
@@ -232,7 +236,7 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--muted);font-s
 .cs-lang-btn{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.03);border:1px solid rgba(148,163,184,.25);color:#cbd5e1;border-radius:10px;padding:7px 10px;font:600 .82rem/1 inherit;letter-spacing:.04em;cursor:pointer;transition:.2s}
 .cs-lang-btn:hover,.cs-lang.open .cs-lang-btn{border-color:#38bdf8;color:#f1f5f9}
 .cs-lang-btn .chev{transition:transform .2s}.cs-lang.open .chev{transform:rotate(180deg)}
-.cs-lang-menu{position:absolute;right:0;top:calc(100% + 8px);min-width:170px;margin:0;padding:6px;list-style:none;background:#0d1524;border:1px solid rgba(148,163,184,.22);border-radius:12px;box-shadow:0 18px 40px -12px rgba(0,0,0,.7);opacity:0;visibility:hidden;transform:translateY(-4px);transition:.18s;display:block!important}
+.cs-lang-menu{position:absolute;left:auto!important;right:0;top:calc(100% + 8px);min-width:170px;margin:0;padding:6px;list-style:none;background:#0d1524;border:1px solid rgba(148,163,184,.22);border-radius:12px;box-shadow:0 18px 40px -12px rgba(0,0,0,.7);opacity:0;visibility:hidden;transform:translateY(-4px);transition:.18s;display:block!important}
 .cs-lang.open .cs-lang-menu{opacity:1;visibility:visible;transform:none}
 .cs-lang-menu li{margin:0}
 .cs-lang-menu a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 12px;border-radius:8px;color:#cbd5e1!important;text-decoration:none;font-size:.9rem;font-weight:500}
@@ -242,10 +246,8 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--muted);font-s
 nav{display:flex;align-items:center;gap:18px}
 .cs-right{display:flex;align-items:center;gap:16px}
 .logo{flex-shrink:0;margin-right:24px}nav a,nav .btn-sm{white-space:nowrap}
-@media(max-width:1279px){nav .cs-lang{order:-1}}
-@media(min-width:861px) and (max-width:1279px){.burger{display:block!important}nav ul{display:none!important;position:absolute;top:68px;left:0;right:0;background:var(--bg2);border-bottom:1px solid var(--line);flex-direction:column;padding:20px;gap:18px!important;align-items:flex-start}nav ul.open{display:flex!important}}
-@media(min-width:1280px){nav ul{gap:18px!important}nav a{font-size:.88rem!important}nav .btn-sm{padding:8px 14px!important}nav{gap:14px}}
-@media(max-width:420px){.cs-right .back{display:none}}
+@media(max-width:860px){nav .cs-lang{order:-1}}
+@media(max-width:420px){.cs-right .back{display:none}.logo{margin-right:8px}nav{gap:8px}}
 </style><link href="https://www.cybershield1.store/crea-il-tuo-sito.html" hreflang="it" rel="alternate"/><link href="https://www.cybershield1.store/en/crea-il-tuo-sito.html" hreflang="en" rel="alternate"/><link href="https://www.cybershield1.store/fr/crea-il-tuo-sito.html" hreflang="fr" rel="alternate"/><link href="https://www.cybershield1.store/es/crea-il-tuo-sito.html" hreflang="es" rel="alternate"/><link href="https://www.cybershield1.store/de/crea-il-tuo-sito.html" hreflang="de" rel="alternate"/><link href="https://www.cybershield1.store/crea-il-tuo-sito.html" hreflang="x-default" rel="alternate"/><script class="cs-ld" type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CyberShield", "item": "https://www.cybershield1.store/en/"}, {"@type": "ListItem", "position": 2, "name": "Build your website: a quote in 10 questions", "item": "https://www.cybershield1.store/en/crea-il-tuo-sito.html"}]}]}</script></head>
 <body>
 <header>
@@ -255,13 +257,7 @@ nav{display:flex;align-items:center;gap:18px}
       CYBER<b>SHIELD</b>
 </a>
 <nav>
-<button aria-label="Menu" class="burger" id="burger">☰</button>
-<ul id="menu">
-<li><a href="./#esempi">Examples</a></li>
-<li><a href="./#prezzi">Pricing</a></li>
-<li><a href="./#faq">FAQ</a></li>
-<li><a class="btn btn-primary btn-sm" href="https://wa.me/393792870887?text=Hi%20Riccardo%2C%20I%20have%20a%20question%20about%20my%20website." rel="noopener" target="_blank">Message us</a></li>
-</ul>
+<a class="btn btn-ghost btn-sm" href="https://wa.me/393792870887?text=Hi%20Riccardo%2C%20I%20have%20a%20question%20about%20my%20website." rel="noopener" target="_blank">Message us</a>
 <div class="cs-lang" data-cs-lang="" data-noi18n=""><button aria-expanded="false" aria-haspopup="true" aria-label="Lingua / Language" class="cs-lang-btn" type="button"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" viewbox="0 0 24 24" width="16"><circle cx="12" cy="12" r="9.2"></circle><path d="M2.8 12h18.4M12 2.8c2.6 2.6 3.9 5.6 3.9 9.2s-1.3 6.6-3.9 9.2c-2.6-2.6-3.9-5.6-3.9-9.2S9.4 5.4 12 2.8z"></path></svg><span>EN</span><span class="chev"><svg aria-hidden="true" fill="none" height="10" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" viewbox="0 0 12 12" width="10"><path d="m3 4.5 3 3 3-3"></path></svg></span></button><ul class="cs-lang-menu" role="menu"><li><a href="../crea-il-tuo-sito.html" hreflang="it" lang="it" role="menuitem">Italiano<small>IT</small></a></li><li><a aria-current="true" href="../en/crea-il-tuo-sito.html" hreflang="en" lang="en" role="menuitem">English<small>EN</small></a></li><li><a href="../fr/crea-il-tuo-sito.html" hreflang="fr" lang="fr" role="menuitem">Français<small>FR</small></a></li><li><a href="../es/crea-il-tuo-sito.html" hreflang="es" lang="es" role="menuitem">Español<small>ES</small></a></li><li><a href="../de/crea-il-tuo-sito.html" hreflang="de" lang="de" role="menuitem">Deutsch<small>DE</small></a></li></ul></div></nav>
 </div>
 </header>
@@ -274,15 +270,9 @@ nav{display:flex;align-items:center;gap:18px}
 <section class="wrap cfg" id="cfg">
 <form class="qbox" id="qform" novalidate="">
 <div aria-hidden="true" class="bar"><i id="barFill"></i></div>
-<p aria-live="polite" class="stepn" id="stepN"><span id="stepCur">1</span> / 10</p>
+<p aria-live="polite" class="stepn" id="stepN"><span id="stepCur">1</span> / 10 · about 2 minutes in total</p>
 <!-- 1 -->
-<fieldset class="q on" data-step="1" data-sum="Name">
-<legend>What is your business called?</legend>
-<p class="hint">We'll put it straight into the draft so you can see how it looks.</p>
-<input autocomplete="organization" class="txt" id="fName" maxlength="40" name="nome" placeholder="E.g. Mario's Trattoria" type="text"/>
-</fieldset>
-<!-- 2 -->
-<fieldset class="q" data-step="2" data-sum="Business">
+<fieldset class="q on" data-step="1" data-sum="Business">
 <legend>What kind of business is it?</legend>
 <p class="hint">We pick photos and sections that suit your work.</p>
 <div class="opts">
@@ -293,8 +283,8 @@ nav{display:flex;align-items:center;gap:18px}
 <label class="opt"><input data-claim="Welcome, we're here for you" data-em="⭐" data-sec="What we do" name="att" type="radio" value="altro"/><span class="chk">✓</span><span class="ico">⭐</span><span class="t">Other</span><span class="d">Gym, B&amp;B, association, craftsman…</span></label>
 </div>
 </fieldset>
-<!-- 3 -->
-<fieldset class="q" data-step="3" data-sum="Site type">
+<!-- 2 -->
+<fieldset class="q" data-req="" data-step="2" data-sum="Site type">
 <legend>What kind of site do you need?</legend>
 <p class="hint">This choice matters most for the price.</p>
 <div class="opts">
@@ -304,8 +294,8 @@ nav{display:flex;align-items:center;gap:18px}
 <label class="opt"><input data-month="69" data-price="1190" name="tipo" type="radio" value="shop"/><span class="chk">✓</span><span aria-hidden="true" class="mini"><b class="h"></b><span class="shop"><b></b><b></b><b></b><b></b><b></b><b></b></span></span><span class="t">Online shop (e-commerce)</span><span class="d">Sell up to 30 products online, with cart and payment.</span><span class="p">1190 €</span></label>
 </div>
 </fieldset>
-<!-- 4 -->
-<fieldset class="q" data-step="4" data-sum="Style">
+<!-- 3 -->
+<fieldset class="q" data-step="3" data-sum="Style">
 <legend>Which style do you like?</legend>
 <p class="hint">Colours and mood of the site. Included in the price.</p>
 <div class="opts">
@@ -315,8 +305,8 @@ nav{display:flex;align-items:center;gap:18px}
 <label class="opt"><input data-ac="#db2777" data-ac2="#7c3aed" data-bg="#fffdf7" data-cd="#f3ecff" data-ln="#e6dcf7" data-mu="#6b5b86" data-on="#fff" data-tx="#1f1235" name="stile" type="radio" value="vivace"/><span class="chk">✓</span><span aria-hidden="true" class="swatch"><span style="background:#fffdf7;border:1px solid #e6dcf7"></span><span style="background:#db2777"></span><span style="background:#7c3aed"></span></span><span class="t">Bright and modern</span><span class="d">Bold colours, for shops and young businesses.</span></label>
 </div>
 </fieldset>
-<!-- 5 -->
-<fieldset class="q" data-multi="" data-step="5" data-sum="Extra sections">
+<!-- 4 -->
+<fieldset class="q" data-multi="" data-step="4" data-sum="Extra sections">
 <legend>What would you like to add?</legend>
 <p class="hint">You can choose more than one, or none.</p>
 <div class="opts one">
@@ -325,17 +315,8 @@ nav{display:flex;align-items:center;gap:18px}
 <label class="opt"><input data-price="90" name="extra" type="checkbox" value="blog"/><span class="chk">✓</span><span class="t">📰 Blog / news</span><span class="d">To post events, offers and news whenever you like.</span><span class="p">+90 €</span></label>
 </div>
 </fieldset>
-<!-- 6 -->
-<fieldset class="q" data-step="6" data-sum="Logo">
-<legend>Do you already have a logo?</legend>
-<p class="hint">If you don't, we'll design one: simple and recognisable.</p>
-<div class="opts">
-<label class="opt"><input data-price="0" name="logo" type="radio" value="si"/><span class="chk">✓</span><span class="t">Yes, I have one</span><span class="d">Send it to us and we'll use it.</span><span class="p">included</span></label>
-<label class="opt"><input data-price="80" name="logo" type="radio" value="no"/><span class="chk">✓</span><span class="t">No, design it for me</span><span class="d">We'll offer you 2 versions.</span><span class="p">+80 €</span></label>
-</div>
-</fieldset>
-<!-- 7 -->
-<fieldset class="q" data-step="7" data-sum="Copy">
+<!-- 5 -->
+<fieldset class="q" data-step="5" data-sum="Copy">
 <legend>Who writes the website copy?</legend>
 <p class="hint">Clear copy also helps people find you on Google.</p>
 <div class="opts">
@@ -343,8 +324,8 @@ nav{display:flex;align-items:center;gap:18px}
 <label class="opt"><input data-price="60" name="testi" type="radio" value="voi"/><span class="chk">✓</span><span class="t">You write it</span><span class="d">Tell us about your business and we'll write it.</span><span class="p">+60 €</span></label>
 </div>
 </fieldset>
-<!-- 8 -->
-<fieldset class="q" data-step="8" data-sum="Languages">
+<!-- 6 -->
+<fieldset class="q" data-step="6" data-sum="Languages">
 <legend>In which languages?</legend>
 <p class="hint">Useful if you have tourists or foreign customers.</p>
 <div class="opts one">
@@ -353,8 +334,8 @@ nav{display:flex;align-items:center;gap:18px}
 <label class="opt"><input data-price="150" data-tag="IT · EN · FR" name="lingue" type="radio" value="3"/><span class="chk">✓</span><span class="t">🌍 3 languages or more</span><span class="p">+150 €</span></label>
 </div>
 </fieldset>
-<!-- 9 -->
-<fieldset class="q" data-step="9" data-sum="Google Maps profile">
+<!-- 7 -->
+<fieldset class="q" data-step="7" data-sum="Google Maps profile">
 <legend>Do you want to look good on Google Maps?</legend>
 <p class="hint">We create or fix your Google profile: hours, photos, link to the site. It's where many customers look you up before coming.</p>
 <div class="opts">
@@ -362,14 +343,29 @@ nav{display:flex;align-items:center;gap:18px}
 <label class="opt"><input data-price="0" name="gmaps" type="radio" value="no"/><span class="chk">✓</span><span class="t">No thanks</span><span class="d">It's already sorted or I don't need it.</span><span class="p">included</span></label>
 </div>
 </fieldset>
-<!-- 10 -->
-<fieldset class="q" data-step="10" data-sum="Management">
+<!-- 8 -->
+<fieldset class="q" data-req="" data-step="8" data-sum="Management">
 <legend>How do you want to manage the site afterwards?</legend>
 <p class="hint">With the monthly plan you pay less up front and don't have to think about anything.</p>
 <div class="opts one">
 <label class="opt"><input name="piano" type="radio" value="mese"/><span class="chk">✓</span><span class="t">🛡️ You take care of it (recommended)</span><span class="d">Hosting, domain, backups, security and small changes included. Cancel any time with 30 days' notice.</span><span class="p"><span data-out="mSubito"></span> up front + <span data-out="mMese"></span> per month</span></label>
-<label class="opt"><input name="piano" type="radio" value="una"/><span class="chk">✓</span><span class="t">🔑 I pay once and manage it myself</span><span class="d">The site is yours. Updates and backups are up to you.</span><span class="p"><span data-out="uSubito"></span> one-off</span></label>
+<label class="opt"><input name="piano" type="radio" value="una"/><span class="chk">✓</span><span class="t">🔑 I pay once and manage it myself</span><span class="d">The site is yours. Domain and hosting included for the first year; renewal is then €79 per year for showcase sites, for the others it is written in the quote. Updates and backups are up to you.</span><span class="p"><span data-out="uSubito"></span> one-off</span></label>
 </div>
+</fieldset>
+<!-- 9 -->
+<fieldset class="q" data-step="9" data-sum="Logo">
+<legend>Do you already have a logo?</legend>
+<p class="hint">Optional: if you're not sure yet, skip it. If you don't have one, we can design it.</p>
+<div class="opts">
+<label class="opt"><input data-price="0" name="logo" type="radio" value="si"/><span class="chk">✓</span><span class="t">Yes, I have one</span><span class="d">Send it to us and we'll use it.</span><span class="p">included</span></label>
+<label class="opt"><input data-price="80" name="logo" type="radio" value="no"/><span class="chk">✓</span><span class="t">No, design it for me</span><span class="d">We'll offer you 2 versions.</span><span class="p">+80 €</span></label>
+</div>
+</fieldset>
+<!-- 10 -->
+<fieldset class="q" data-step="10" data-sum="Name">
+<legend>What is your business called?</legend>
+<p class="hint">Optional: we put it in the draft so you can see how it looks.</p>
+<input autocomplete="organization" class="txt" id="fName" maxlength="40" name="nome" placeholder="E.g. Mario's Trattoria" type="text"/>
 </fieldset>
 <!-- FINE -->
 <div aria-live="polite" class="fin" id="fin">
@@ -380,6 +376,7 @@ nav{display:flex;align-items:center;gap:18px}
 <div class="tot"><span>To pay now</span><b data-out="finSubito"></b></div>
 <div class="tot m"><span>Per month</span><b data-out="finMese"></b></div>
 </div>
+<p class="lead" hidden="" id="finSalt" style="font-size:.9rem;margin-bottom:14px">Items marked “to be decided” are not in the price: we go through them together before the written quote.</p>
 <ul class="rec" id="rec"></ul>
 <div class="acts">
 <a class="btn btn-wa" href="https://wa.me/393792870887" id="waSend" rel="noopener" target="_blank">💬 Send the quote on WhatsApp</a>
@@ -399,6 +396,7 @@ nav{display:flex;align-items:center;gap:18px}
 </div>
 <div class="nav-q" id="navQ">
 <button class="btn btn-ghost" id="prev" type="button">← Back</button>
+<button class="skip" id="skip" type="button">Skip</button>
 <button class="btn btn-primary" id="next" type="button">Next →</button>
 </div>
 </form>
@@ -437,27 +435,25 @@ nav{display:flex;align-items:center;gap:18px}
 <div class="price-row"><span class="lbl" id="lblSubito">To pay now</span><span class="val" data-out="liveSubito">—</span></div>
 <div class="price-row" hidden="" id="rowMese"><span class="lbl">Per month</span><span class="val m" data-out="liveMese"></span></div>
 <p class="alt" hidden="" id="altTxt">Or with the monthly plan: <b data-out="altSubito"></b> up front + <b data-out="altMese"></b> per month</p>
-<p class="note">Indicative price, + VAT where applicable. We confirm it in writing before any payment.</p>
+<p class="note">Fixed price for the options chosen, no VAT to add. We confirm it in writing before any payment.</p>
 </div>
 </aside>
 </section>
 <!-- testi usati dallo script (tradotti con il resto della pagina) -->
 <div hidden="" id="str">
-<span data-k="mese">per month</span> <span data-k="nessuno">none</span> <span data-k="nessunMese">no monthly fee</span> <span data-k="inizio">Hi Riccardo, I built my site with your configurator. Here's the quote:</span> <span data-k="subito">To pay now</span> <span data-k="fine">Can you confirm it?</span> <span data-k="manca">Choose an answer to continue</span> <span data-k="avanti">Next →</span> <span data-k="menu_multi">Home|About us|Services|Contact</span> <span data-k="menu_book">Home|Book|Contact</span> <span data-k="menu_shop">Home|Shop|Cart|Contact</span> <span data-k="guarda">👁 See the draft</span> <span data-k="torna">↑ Back to the questions</span> <span data-k="vedi">See the finished draft →</span>
+<span data-k="mese">per month</span> <span data-k="nessuno">none</span> <span data-k="dopo">to be decided</span> <span data-k="nessunMese">no monthly fee</span> <span data-k="inizio">Hi Riccardo, I built my site with your configurator. Here's the quote:</span> <span data-k="subito">To pay now</span> <span data-k="fine">Can you confirm it?</span> <span data-k="manca">Choose an answer to continue</span> <span data-k="avanti">Next →</span> <span data-k="menu_multi">Home|About us|Services|Contact</span> <span data-k="menu_book">Home|Book|Contact</span> <span data-k="menu_shop">Home|Shop|Cart|Contact</span> <span data-k="guarda">👁 See the draft</span> <span data-k="torna">↑ Back to the questions</span> <span data-k="vedi">See the finished draft →</span>
 </div>
 </main>
 <button class="peek" id="peek" type="button"><span id="peekTxt">👁 See the draft</span><b data-out="liveSubito">—</b></button>
 <footer>
 <div class="wrap foot">
 <div><strong style="color:var(--text)">CyberShield</strong> by Riccardo Apicella · Turin — websites and security for local businesses</div>
-<div><a href="https://wa.me/393792870887">WhatsApp 379 287 0887</a> · <a href="mailto:infocybershield5@gmail.com">Email</a> · <a href="privacy.html">Privacy</a></div>
+<div><a href="https://wa.me/393792870887">WhatsApp +39 379 287 0887</a> · <a href="mailto:riccardo@cybershield1.store">riccardo@cybershield1.store</a> · <a href="privacy.html">Privacy</a></div>
 <div>© 2026 CyberShield. All rights reserved. <span style="opacity:.7">Example photos from Wikimedia Commons (D. Pugliesi, CC BY-SA 4.0; Wilfredor, CC0).</span></div>
 </div>
 </footer>
 <script>
 (function(){
-var burger=document.getElementById('burger'),menu=document.getElementById('menu');
-burger.addEventListener('click',function(){menu.classList.toggle('open')});
 
 var $=function(id){return document.getElementById(id)};
 var S={};document.querySelectorAll('#str [data-k]').forEach(function(e){S[e.dataset.k]=e.textContent.trim()});
@@ -519,7 +515,7 @@ function render(){
 function answered(i){
   var q=steps[i];
   if(q.hasAttribute('data-multi'))return true;
-  if(i===0)return $('fName').value.trim().length>0;
+  if(q.contains($('fName')))return true;
   return !!q.querySelector('input:checked');
 }
 function go(i){
@@ -534,20 +530,23 @@ function go(i){
   else finish();
   if(window.innerWidth<=900&&i>0){form.scrollIntoView({behavior:'smooth',block:'start'})}
 }
-function upd(){$('next').disabled=!answered(cur);$('next').title=answered(cur)?'':S.manca}
+function upd(){
+  var q=steps[cur];$('skip').hidden=!q||q.hasAttribute('data-req')||q.hasAttribute('data-multi')||q.contains($('fName'));
+  $('next').disabled=!answered(cur);$('next').title=answered(cur)?'':S.manca}
 
 function finish(){
   var c=calc(),p=val('piano'),mese=p&&p.value==='mese';
   out('finSubito',fmt(mese?c.mSub:c.una));out('finMese',mese?fmt(c.mese):S.nessunMese);
-  var rec=$('rec');rec.innerHTML='';var lines=[];
+  var rec=$('rec');rec.innerHTML='';var lines=[],salt=false;
   steps.forEach(function(q,i){
     var k=q.dataset.sum,v;
-    if(i===0)v=$('fName').value.trim();
-    else{var ch=[].slice.call(q.querySelectorAll('input:checked')).map(label);v=ch.length?ch.join(', '):S.nessuno}
+    if(q.contains($('fName'))){v=$('fName').value.trim();if(!v)return}
+    else{var ch=[].slice.call(q.querySelectorAll('input:checked')).map(label);v=ch.length?ch.join(', '):q.hasAttribute('data-multi')?S.nessuno:(salt=true,S.dopo)}
     var li=document.createElement('li'),a=document.createElement('span'),b=document.createElement('span');
     a.textContent=k;b.textContent=v;li.appendChild(a);li.appendChild(b);rec.appendChild(li);
     lines.push('• '+k+': '+v);
   });
+  $('finSalt').hidden=!salt;
   var tot=S.subito+': '+fmt(mese?c.mSub:c.una)+(mese?' + '+fmt(c.mese)+' '+S.mese:'');
   var msg=S.inizio+'\n\n'+lines.join('\n')+'\n\n'+tot+'\n\n'+S.fine;
   $('waSend').href='https://wa.me/393792870887?text='+encodeURIComponent(msg);
@@ -560,10 +559,11 @@ form.addEventListener('change',function(e){
   if(e.target.type==='radio'&&cur<N-1){setTimeout(function(){if(answered(cur))go(cur+1)},380)}
 });
 form.addEventListener('submit',function(e){e.preventDefault()});
-$('fName').addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();if(answered(0))go(1)}});
+$('fName').addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();go(cur+1)}});
 $('next').addEventListener('click',function(){if(answered(cur))go(cur+1)});
+$('skip').addEventListener('click',function(){steps[cur].querySelectorAll('input:checked').forEach(function(x){x.checked=false});render();go(cur+1)});
 $('prev').addEventListener('click',function(){if(cur>0)go(cur-1)});
-$('restart').addEventListener('click',function(){form.reset();render();go(0);$('fName').focus()});
+$('restart').addEventListener('click',function(){form.reset();render();go(0)});
 // mobile: bottone che porta alla bozza e ritorna alle domande
 var side=document.querySelector('.side'),inView=false;
 if('IntersectionObserver' in window){new IntersectionObserver(function(e){inView=e[0].intersectionRatio>=.5;$('peekTxt').textContent=inView?S.torna:S.guarda},{threshold:[0,.5,1]}).observe($('screen'))}

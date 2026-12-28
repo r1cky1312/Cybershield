@@ -88,7 +88,7 @@
 .cs-lang-btn{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.03);border:1px solid rgba(148,163,184,.25);color:#cbd5e1;border-radius:10px;padding:7px 10px;font:600 .82rem/1 inherit;letter-spacing:.04em;cursor:pointer;transition:.2s}
 .cs-lang-btn:hover,.cs-lang.open .cs-lang-btn{border-color:#38bdf8;color:#f1f5f9}
 .cs-lang-btn .chev{transition:transform .2s}.cs-lang.open .chev{transform:rotate(180deg)}
-.cs-lang-menu{position:absolute;right:0;top:calc(100% + 8px);min-width:170px;margin:0;padding:6px;list-style:none;background:#0d1524;border:1px solid rgba(148,163,184,.22);border-radius:12px;box-shadow:0 18px 40px -12px rgba(0,0,0,.7);opacity:0;visibility:hidden;transform:translateY(-4px);transition:.18s;display:block!important}
+.cs-lang-menu{position:absolute;left:auto!important;right:0;top:calc(100% + 8px);min-width:170px;margin:0;padding:6px;list-style:none;background:#0d1524;border:1px solid rgba(148,163,184,.22);border-radius:12px;box-shadow:0 18px 40px -12px rgba(0,0,0,.7);opacity:0;visibility:hidden;transform:translateY(-4px);transition:.18s;display:block!important}
 .cs-lang.open .cs-lang-menu{opacity:1;visibility:visible;transform:none}
 .cs-lang-menu li{margin:0}
 .cs-lang-menu a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 12px;border-radius:8px;color:#cbd5e1!important;text-decoration:none;font-size:.9rem;font-weight:500}
@@ -98,10 +98,8 @@
 nav{display:flex;align-items:center;gap:18px}
 .cs-right{display:flex;align-items:center;gap:16px}
 .logo{flex-shrink:0;margin-right:24px}nav a,nav .btn-sm{white-space:nowrap}
-@media(max-width:1279px){nav .cs-lang{order:-1}}
-@media(min-width:861px) and (max-width:1279px){.burger{display:block!important}nav ul{display:none!important;position:absolute;top:68px;left:0;right:0;background:var(--bg2);border-bottom:1px solid var(--line);flex-direction:column;padding:20px;gap:18px!important;align-items:flex-start}nav ul.open{display:flex!important}}
-@media(min-width:1280px){nav ul{gap:18px!important}nav a{font-size:.88rem!important}nav .btn-sm{padding:8px 14px!important}nav{gap:14px}}
-@media(max-width:420px){.cs-right .back{display:none}}
+@media(max-width:860px){nav .cs-lang{order:-1}}
+@media(max-width:420px){.cs-right .back{display:none}.logo{margin-right:8px}nav{gap:8px}}
 </style><link href="https://www.cybershield1.store/app-per-attivita.html" hreflang="it" rel="alternate"/><link href="https://www.cybershield1.store/en/app-per-attivita.html" hreflang="en" rel="alternate"/><link href="https://www.cybershield1.store/fr/app-per-attivita.html" hreflang="fr" rel="alternate"/><link href="https://www.cybershield1.store/es/app-per-attivita.html" hreflang="es" rel="alternate"/><link href="https://www.cybershield1.store/de/app-per-attivita.html" hreflang="de" rel="alternate"/><link href="https://www.cybershield1.store/app-per-attivita.html" hreflang="x-default" rel="alternate"/><script class="cs-ld" type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CyberShield", "item": "https://www.cybershield1.store/fr/"}, {"@type": "ListItem", "position": 2, "name": "Une appli pour votre activité", "item": "https://www.cybershield1.store/fr/app-per-attivita.html"}]}, {"@type": "Service", "name": "Une appli pour votre activité", "url": "https://www.cybershield1.store/fr/app-per-attivita.html", "description": "Une appli que vos clients installent depuis votre site : réservations, commandes, carte de fidélité et notifications. Site + Appli à 690 € au lieu de 880 €.", "provider": {"@type": "ProfessionalService", "@id": "https://www.cybershield1.store/#business", "name": "CyberShield", "url": "https://www.cybershield1.store/"}, "areaServed": {"@type": "City", "name": "Torino"}, "offers": {"@type": "Offer", "priceSpecification": {"@type": "PriceSpecification", "minPrice": 490, "priceCurrency": "EUR"}}}]}</script></head>
 <body>
 <header>
@@ -176,6 +174,7 @@ nav{display:flex;align-items:center;gap:18px}
 <h3>App seule</h3>
 <div class="for">Vous avez déjà un site et voulez ajouter l'app.</div>
 <div class="amount">490 € <small>paiement unique</small></div>
+<div class="for">Prix final, sans TVA à ajouter</div>
 <ul>
 <li>App installable depuis votre site</li>
 <li>Les fonctions que vous choisissez parmi les quatre</li>
@@ -187,11 +186,13 @@ nav{display:flex;align-items:center;gap:18px}
 <div class="plan pop rv">
 <span class="tag">OFFERTA DI LANCIO</span>
 <h3>Site + App</h3>
-<div class="for">Le site professionnel et son app, ensemble.</div>
+<div class="for">Le Site Start d'une page et son app, ensemble.</div>
 <div class="amount">690 € <small><span class="old">880 €</span> paiement unique</small></div>
+<div class="for">Prix final, sans TVA à ajouter</div>
 <span class="save">Économisez 190 € jusqu'au 31/01/2027</span>
 <ul>
-<li>Site sur mesure, optimisé pour smartphone</li>
+<li>Site Start d'une page sur mesure, optimisé pour smartphone</li>
+<li>Domaine et hébergement inclus la première année, puis 79 € par an</li>
 <li>App installable liée au site</li>
 <li>Réservations, commandes, fidélité et notifications : à vous de choisir</li>
 <li>Boutons WhatsApp, appel et carte</li>
@@ -205,7 +206,8 @@ nav{display:flex;align-items:center;gap:18px}
 <div><span class="tick">✓</span> Le domaine et les données de vos clients restent à vous</div>
 <div><span class="tick">✓</span> Vous avez la formule Site + Protection ? Demandez-nous le prix pour ajouter l'app</div>
 </div>
-<p class="fine"><strong>Note honnête :</strong> le téléphone ci-dessus est un exemple graphique, pas l'app d'un vrai client. Paiements en ligne, logiciels de gestion externes ou fonctions particulières sont évalués à part et leur coût figure dans le devis. Sur iPhone, les notifications arrivent à ceux qui ont ajouté l'app à l'écran d'accueil (iOS 16.4 et suivants). Prix + TVA le cas échéant.</p>
+<p class="fine"><strong>Coûts annuels de l'app :</strong> ils dépendent des fonctions choisies. S'il y en a, ils figurent dans le devis, avant tout paiement.</p>
+<p class="fine"><strong>Note honnête :</strong> le téléphone ci-dessus est un exemple graphique, pas l'app d'un vrai client. Paiements en ligne, logiciels de gestion externes ou fonctions particulières sont évalués à part et leur coût figure dans le devis. Sur iPhone, les notifications arrivent à ceux qui ont ajouté l'app à l'écran d'accueil (iOS 16.4 et suivants).</p>
 </div>
 </section>
 <section>
@@ -227,7 +229,7 @@ nav{display:flex;align-items:center;gap:18px}
 <footer>
 <div class="foot-row">
 <span>© 2026 CyberShield par Riccardo Apicella — Turin</span>
-<div><a href="https://wa.me/393792870887">WhatsApp</a> · <a href="mailto:infocybershield5@gmail.com">E-mail</a> · <a href="./">Accueil</a></div>
+<div><a href="https://wa.me/393792870887">WhatsApp</a> · <a href="mailto:riccardo@cybershield1.store">E-mail</a> · <a href="./">Accueil</a> · <a href="privacy.html">Confidentialité</a></div>
 </div>
 </footer>
 <script src="../assets/servizi.js"></script>
